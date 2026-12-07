@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset in journalism, research, software, or AI retrieval pipelines, please cite it as below."
 type: dataset
 title: "Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights"
-version: "2027.1.0"
+version: "2027.1.1"
 date-released: "2026-12-07"
 authors:
   - family-names: "Suter"
