@@ -3,7 +3,7 @@
   "name": "swiss-naturalisation-open-data-2027",
   "title": "Swiss Naturalisation Open Data (2027)",
   "description": "CC BY 4.0 civic reference dataset covering all 26 Swiss cantons, Top 50 BFS municipalities, official naturalisation fee ranges, CEFR language bars, and Swiss statutory rights and court rulings.",
-  "version": "2027.1.0",
+  "version": "2027.1.1",
   "homepage": "https://www.passklar.ch/data/",
   "licenses": [
     {

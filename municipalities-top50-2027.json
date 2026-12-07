@@ -1,12 +1,14 @@
 {
   "schemaVersion": "1.0.0",
   "dataset": "swiss-naturalisation-municipalities-top50-2027",
-  "version": "2027.1.0",
+  "version": "2027.1.1",
   "title": "Top 50 Swiss Municipalities (BFS Registry): Naturalisation Context and Local Legislatures (2027)",
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "publisher": "Emphanic",
   "canonicalUrl": "https://www.passklar.ch/data/",
+  "doi": "10.5281/zenodo.24951348",
+  "doiUrl": "https://doi.org/10.5281/zenodo.24951348",
   "lastUpdated": "2026-12-03",
   "disclaimer": "Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.",
   "registrySource": {

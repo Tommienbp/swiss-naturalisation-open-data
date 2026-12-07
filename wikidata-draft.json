@@ -124,6 +124,7 @@
     },
     "P953_openDataDistributionUrl": "https://www.passklar.ch/data/",
     "P1324_openDataRepository": "https://github.com/Tommienbp/swiss-naturalisation-open-data",
+    "P356_doi": "10.5281/zenodo.24951348",
     "sameAs": [
       "https://apps.apple.com/ch/app/passklar/id6833017321",
       "https://play.google.com/store/apps/details?id=ch.passklar.app",
@@ -133,7 +134,8 @@
       "https://www.instagram.com/passklar/",
       "https://www.tiktok.com/@passklar",
       "https://www.youtube.com/@Passklar",
-      "https://github.com/Tommienbp/swiss-naturalisation-open-data"
+      "https://github.com/Tommienbp/swiss-naturalisation-open-data",
+      "https://doi.org/10.5281/zenodo.24951348"
     ]
   },
   "verifiableFacts": {

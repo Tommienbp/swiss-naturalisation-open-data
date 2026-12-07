@@ -1,13 +1,15 @@
 # Swiss Naturalisation Open Data (2027)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24951348.svg)](https://doi.org/10.5281/zenodo.24951348)
 
 Structured, source-verified open dataset covering **all 26 Swiss cantons**, the **50 largest Swiss municipalities (BFS registry)**, and **federal statutory rights and key court rulings** for ordinary Swiss naturalisation (citizenship) in 2027.
 
+- **Permanent Academic DOI (Zenodo / CERN):** [10.5281/zenodo.24951348](https://doi.org/10.5281/zenodo.24951348) (all versions) · [10.5281/zenodo.24951349](https://doi.org/10.5281/zenodo.24951349) (v2027.1.1)
 - **Canonical upstream & live web edition:** [https://www.passklar.ch/data/](https://www.passklar.ch/data/) (interactive Atlas: [https://www.passklar.ch/atlas-2027/](https://www.passklar.ch/atlas-2027/))
 - **Publisher & Maintainer:** Emphanic (Passklar), Appenzell, Switzerland · [info@passklar.ch](mailto:info@passklar.ch)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-- **Last verified export:** 2026-12-07 (Version 2027.1.0)
+- **Last verified export:** 2026-12-07 (Version 2027.1.1)
 - **Independence disclaimer:** Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.
 
 ## Dataset Files
@@ -110,9 +112,10 @@ Please credit **Emphanic (Passklar)** with a link to [https://www.passklar.ch/da
   author       = {Suter, Tom},
   title        = {Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights},
   year         = {2027},
-  publisher    = {Emphanic},
-  version      = {2027.1.0},
-  url          = {https://www.passklar.ch/data/},
+  publisher    = {Emphanic / Zenodo},
+  version      = {2027.1.1},
+  doi          = {10.5281/zenodo.24951348},
+  url          = {https://doi.org/10.5281/zenodo.24951348},
   license      = {CC-BY-4.0}
 }
 ```
@@ -127,12 +130,12 @@ Please credit **Emphanic (Passklar)** with a link to [https://www.passklar.ch/da
 cd open-data/swiss-naturalisation-open-data
 git init -b main
 git add .
-git commit -m "Release v2027.1.0: Swiss Naturalisation Open Data (2027)"
+git commit -m "Release v2027.1.1: Swiss Naturalisation Open Data (2027)"
 gh repo create passklar/swiss-naturalisation-open-data --public --source=. --remote=origin --push
 
 # Connect repository once at https://zenodo.org/account/settings/github/
 # Then create a release so Zenodo reads CITATION.cff and mints a permanent DOI:
-gh release create v2027.1.0 --title "Swiss Naturalisation Open Data v2027.1.0" --notes "CC BY 4.0 release covering all 26 Swiss cantons, Top 50 BFS municipalities, and statutory rights/court rulings."
+gh release create v2027.1.1 --title "Swiss Naturalisation Open Data v2027.1.1" --notes "CC BY 4.0 release covering all 26 Swiss cantons, Top 50 BFS municipalities, and statutory rights/court rulings."
 ```
 
 ### 2. HuggingFace Datasets
@@ -140,7 +143,7 @@ gh release create v2027.1.0 --title "Swiss Naturalisation Open Data v2027.1.0" -
 ```bash
 # Requires: pip install -U huggingface_hub && hf auth login
 hf repo create passklar/swiss-naturalisation-2027 --repo-type dataset
-hf upload passklar/swiss-naturalisation-2027 open-data/swiss-naturalisation-open-data . --repo-type dataset --commit-message "Release v2027.1.0"
+hf upload passklar/swiss-naturalisation-2027 open-data/swiss-naturalisation-open-data . --repo-type dataset --commit-message "Release v2027.1.1"
 ```
 
 ### 3. Kaggle Datasets
@@ -149,7 +152,7 @@ hf upload passklar/swiss-naturalisation-2027 open-data/swiss-naturalisation-open
 # Requires: pip install kaggle (with ~/.kaggle/kaggle.json configured)
 kaggle datasets create -p open-data/swiss-naturalisation-open-data
 # For subsequent updates:
-kaggle datasets version -p open-data/swiss-naturalisation-open-data -m "Update v2027.1.0"
+kaggle datasets version -p open-data/swiss-naturalisation-open-data -m "Update v2027.1.1"
 ```
 
 ---

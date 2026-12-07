@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "dataset": "swiss-naturalisation-cantons-2027",
-  "version": "2027.1.0",
+  "version": "2027.1.1",
   "title": "Swiss Naturalisation Requirements, Exam Formats, Language Bars and Fees by Canton (2027)",
   "license": "CC-BY-4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -13,7 +13,10 @@
     "website": "https://www.passklar.ch/"
   },
   "canonicalUrl": "https://www.passklar.ch/data/",
-  "repositoryUrl": "https://github.com/passklar/swiss-naturalisation-open-data",
+  "repositoryUrl": "https://github.com/Tommienbp/swiss-naturalisation-open-data",
+  "doi": "10.5281/zenodo.24951348",
+  "versionDoi": "10.5281/zenodo.24951349",
+  "doiUrl": "https://doi.org/10.5281/zenodo.24951348",
   "lastUpdated": "2026-12-07",
   "disclaimer": "Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.",
   "federal": {

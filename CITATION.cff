@@ -3,7 +3,15 @@ message: "If you use this dataset in journalism, research, software, or AI retri
 type: dataset
 title: "Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights"
 version: "2027.1.1"
+doi: "10.5281/zenodo.24951348"
 date-released: "2026-12-07"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24951348"
+    description: "Zenodo concept DOI (resolves to all versions)"
+  - type: doi
+    value: "10.5281/zenodo.24951349"
+    description: "Zenodo version DOI for v2027.1.1"
 authors:
   - family-names: "Suter"
     given-names: "Tom"
