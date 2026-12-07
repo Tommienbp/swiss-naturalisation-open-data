@@ -1,0 +1,295 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "swiss-citizenship-rights-rulings-2027",
+  "version": "2027.1.0",
+  "title": "Swiss Naturalisation Statutory Rights (BüG / BüV) and Key Court Rulings (2027)",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Emphanic",
+  "canonicalUrl": "https://www.passklar.ch/data/",
+  "lastUpdated": "2026-12-07",
+  "disclaimer": "Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.",
+  "count": 16,
+  "boundaryPhrases": {
+    "de": [
+      "Darf ich fragen, warum das für mein Gesuch wichtig ist?",
+      "Das ist für mich privat. Alle anderen Fragen beantworte ich gern."
+    ],
+    "fr": [
+      "Puis-je demander pourquoi cela est important pour ma demande ?",
+      "C’est personnel pour moi. Je réponds volontiers à toutes les autres questions."
+    ],
+    "it": [
+      "Posso chiedere perché questo è importante per la mia domanda?",
+      "Questo è personale per me. Rispondo volentieri a tutte le altre domande."
+    ]
+  },
+  "records": [
+    {
+      "id": "bge-146-i-49",
+      "category": "federal_supreme_court",
+      "citation": "BGE 146 I 49",
+      "authority": "Swiss Federal Supreme Court (Bundesgericht / Tribunal federal / Tribunale federale)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2019-12-18",
+      "topic": "Proportionality and ban on trick trivia in interviews",
+      "summary": "The highest Swiss court ruled that unfair trick details have no place in a hearing. Everyday integration and your life here matter most.",
+      "applicantTakeaway": "Commissions must assess overall integration rather than isolated specialist trivia that average local citizens would not know.",
+      "sourceLabel": "Bundesgericht BGE 146 I 49",
+      "sourceUrl": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=atf%3A%2F%2F146-I-49%3Ade",
+      "alternateOfficialUrls": [
+        "https://relevancy.bger.ch/cgi-bin/JumpCGI?id=BGE_146_I_49"
+      ]
+    },
+    {
+      "id": "bger-1d-3-2026",
+      "category": "federal_supreme_court",
+      "citation": "BGer 1D_3/2026",
+      "authority": "Swiss Federal Supreme Court (confirming Verwaltungsgericht Schwyz)",
+      "cantonScope": "CH (originating in SZ)",
+      "decisionOrEffectiveDate": "2026-09-23",
+      "topic": "Overall integration outweighs isolated cultural or village-nickname trivia",
+      "summary": "Confirmed that refusing naturalisation over missing the first line of the national anthem or an unofficial village nickname is arbitrary when overall integration is strong.",
+      "applicantTakeaway": "An isolated knowledge gap in an oral hearing cannot override documented social, family, and professional integration.",
+      "sourceLabel": "Bundesgericht 1D_3/2026 (23.09.2026)",
+      "sourceUrl": "https://www.bger.ch",
+      "alternateOfficialUrls": [
+        "https://droitpourlapratique.ch/decision/108768/2026"
+      ]
+    },
+    {
+      "id": "ag-handbuch-anhang-3",
+      "category": "cantonal_court_or_guidance",
+      "citation": "AG Handbuch Einbuergerungen, Anhang 3",
+      "authority": "Kanton Aargau (Departement Volkswirtschaft und Inneres)",
+      "cantonScope": "AG (persuasive across CH)",
+      "decisionOrEffectiveDate": "2026-01-01",
+      "topic": "Structured interview guidelines and prohibition of stereotype refusals",
+      "summary": "Cantonal courts have overturned refusals based on isolated clichés such as skiing or reciting every verse of the anthem when overall integration is solid.",
+      "applicantTakeaway": "Where a candidate has already passed a cantonal written test, the municipal interview should explore lived integration rather than re-testing trivia.",
+      "sourceLabel": "Kanton Aargau: Handbuch ordentliche Einbürgerungen, Anhang 3",
+      "sourceUrl": "https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/handbuch-ordentliche-einbuergerungen/handbuch-anhang-3-hinweise-einbuergerungsgespraech.pdf",
+      "alternateOfficialUrls": []
+    },
+    {
+      "id": "ag-wbe-2022-322",
+      "category": "cantonal_court_or_guidance",
+      "citation": "Verwaltungsgericht Aargau WBE.2022.322",
+      "authority": "Administrative Court of Canton Aargau",
+      "cantonScope": "AG",
+      "decisionOrEffectiveDate": "2022-11-22",
+      "topic": "Minority offence threshold (Bagatellschwelle)",
+      "summary": "Held that a minor threshold must be exceeded before an applicant can be deemed non-compliant with the legal order; demanding an absolute spotless record is untenable.",
+      "applicantTakeaway": "Minor historical infractions below the statutory seriousness threshold do not automatically bar naturalisation.",
+      "sourceLabel": "Verwaltungsgericht Aargau, WBE.2022.322 (22.11.2022)",
+      "sourceUrl": "https://files.entscheidsuche.ch/chunks/AG/OG/006/WBE-2022-322_2022-11-22.pdf",
+      "alternateOfficialUrls": []
+    },
+    {
+      "id": "ag-wbe-2024-294",
+      "category": "cantonal_court_or_guidance",
+      "citation": "Verwaltungsgericht Aargau WBE.2024.294",
+      "authority": "Administrative Court of Canton Aargau",
+      "cantonScope": "AG",
+      "decisionOrEffectiveDate": "2026-01-19",
+      "topic": "Mild juvenile reprimand (Verweis) does not justify arbitrary refusal",
+      "summary": "Overturned a cantonal committee refusal grounded solely on a mild juvenile reprimand from adolescence despite lifelong Swiss schooling and integration.",
+      "applicantTakeaway": "Proportionality applies strictly to minor juvenile sanctions when assessing integration.",
+      "sourceLabel": "Verwaltungsgericht Aargau, WBE.2024.294 (19.01.2026)",
+      "sourceUrl": "https://files.entscheidsuche.ch/chunks/AG/OG/006/WBE-2024-294_2026-01-19.pdf",
+      "alternateOfficialUrls": []
+    },
+    {
+      "id": "ag-wbe-2024-259",
+      "category": "cantonal_court_or_guidance",
+      "citation": "Verwaltungsgericht Aargau WBE.2024.259",
+      "authority": "Administrative Court of Canton Aargau",
+      "cantonScope": "AG",
+      "decisionOrEffectiveDate": "2026-07-09",
+      "topic": "Promptly rectified minor administrative lapse",
+      "summary": "Overturned an excessive refusal where a long-term resident overlooked an insurance letter while on holiday and paid immediately, granting cantonal and municipal citizenship directly.",
+      "applicantTakeaway": "Authorities must evaluate minor administrative mistakes proportionately rather than mechanically.",
+      "sourceLabel": "Verwaltungsgericht Aargau, WBE.2024.259 (09.07.2026)",
+      "sourceUrl": "https://entscheidsuche.ch/docs/AG_Gerichte/AG_OG_006_WBE-2024-259_2026-07-09.pdf",
+      "alternateOfficialUrls": []
+    },
+    {
+      "id": "bueg-art-9",
+      "category": "federal_statute",
+      "citation": "BüG Art. 9 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Formal federal residence prerequisites (Permit C, 10 years, youth double counting)",
+      "summary": "Requires a Permit C (settlement permit) at filing and 10 years of residence in Switzerland, including 3 of the last 5 years. Years lived in Switzerland between age 8 and 18 count double, with a mandatory floor of 6 actual calendar years.",
+      "applicantTakeaway": "Check both your Permit C date and your actual vs credited years (minimum 6 real calendar years) before filing.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 9",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-11",
+      "category": "federal_statute",
+      "citation": "BüG Art. 11 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Material prerequisites for ordinary naturalisation",
+      "summary": "Requires successful integration, familiarity with Swiss living conditions, and posing no threat to Switzerland internal or external security.",
+      "applicantTakeaway": "Knowledge tests and municipal interviews are legal tools to verify familiarity with Swiss living conditions under Art. 11.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 11",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-12",
+      "category": "federal_statute",
+      "citation": "BüG Art. 12 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Statutory integration criteria and hardship proportionality (Art. 12 para. 2)",
+      "summary": "Defines integration through respect for public security/order and constitutional values, national language competence, participation in economic life or education, and support for family integration. Art. 12 para. 2 requires appropriate account of disability, illness, or serious personal circumstances.",
+      "applicantTakeaway": "Applicants with documented health, disability, or serious personal circumstances have a statutory right to proportionate consideration under Art. 12 para. 2.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 12",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-16",
+      "category": "federal_statute",
+      "citation": "BüG Art. 16 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Mandatory written reasons for any refusal (Begründungspflicht)",
+      "summary": "By federal law, a negative decision must explain the reasons in writing. You cannot be turned down without a clear ground.",
+      "applicantTakeaway": "An unexplained or purely political refusal violates federal law and can be challenged through cantonal appeal procedures.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 16",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-18",
+      "category": "federal_statute",
+      "citation": "BüG Art. 18 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (2 to 5 years set per canton)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Cantonal and municipal residence requirement (2 to 5 years)",
+      "summary": "Cantons and Gemeinden ask for 2 to 5 years of local residence. Check with your Gemeinde before moving while your application is open.",
+      "applicantTakeaway": "Always verify with your Gemeinde before relocating across municipal or cantonal borders while an application is pending.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 18",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-33",
+      "category": "federal_statute",
+      "citation": "BüG Art. 33 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Countable residence permit categories (B/C full, F half, L/N zero)",
+      "summary": "Specifies which Swiss residence permits count toward the 10-year federal threshold: Permits B and C count in full, Permit F (provisional admission) counts half, and Permits L and N do not count.",
+      "applicantTakeaway": "Exclude L and N permit years and halve F permit years when computing your earliest ordinary filing date.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 33",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "bueg-art-35",
+      "category": "federal_statute",
+      "citation": "BüG Art. 35 (SR 141.0)",
+      "authority": "Swiss Federal Assembly (Bundesgesetz über das Schweizer Bürgerrecht)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Cost-covering fee principle (Kostendeckungsprinzip)",
+      "summary": "Federal, cantonal, and municipal naturalisation fees may at most cover the actual procedural costs; punitive or profit-making fees are prohibited.",
+      "applicantTakeaway": "Even under Art. 35, actual cantonal and municipal procedures vary widely from roughly CHF 600 to CHF 6,000 total.",
+      "sourceLabel": "Fedlex: Bürgerrechtsgesetz (BüG, SR 141.0), Art. 35",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/it",
+        "https://www.fedlex.admin.ch/eli/cc/2016/404/en"
+      ]
+    },
+    {
+      "id": "buev-art-2",
+      "category": "federal_ordinance",
+      "citation": "BüV Art. 2 (SR 141.01)",
+      "authority": "Swiss Federal Council (Bürgerrechtsverordnung)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Familiarity with Swiss living conditions (civic knowledge and social contacts)",
+      "summary": "Defines familiarity with Swiss living conditions as basic knowledge of Swiss geography, history, politics, and society, participation in social and cultural life, and contacts with Swiss residents.",
+      "applicantTakeaway": "Prepare both concrete local/cantonal civic knowledge and real examples of your everyday social contacts in Switzerland.",
+      "sourceLabel": "Fedlex: Bürgerrechtsverordnung (BüV, SR 141.01), Art. 2",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/543/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/it"
+      ]
+    },
+    {
+      "id": "buev-art-6",
+      "category": "federal_ordinance",
+      "citation": "BüV Art. 6 (SR 141.01)",
+      "authority": "Swiss Federal Council (Bürgerrechtsverordnung)",
+      "cantonScope": "CH (federal floor B1/A2; 4 cantons NW/SZ/TG/ZG require B2/B1)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "Federal language floor (B1 spoken, A2 written), dialect non-requirement, and exemptions",
+      "summary": "Sets the federal floor at CEFR B1 spoken and A2 written in a Swiss national language (Standard German, French, Italian, or Romansh; Swiss-German dialect is never legally required to speak). Art. 6 para. 2 exempts native speakers, 5 years of compulsory schooling, and secondary II or tertiary graduates in that language.",
+      "applicantTakeaway": "In 22 cantons the fide language passport (up to B1) covers the spoken requirement. In NW, SZ, TG, and ZG, fide stops short of B2 spoken, so a recognised B2 certificate (Goethe, telc, ÖSD, SDS) is needed unless exempt.",
+      "sourceLabel": "Fedlex: Bürgerrechtsverordnung (BüV, SR 141.01), Art. 6",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/543/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/it",
+        "https://www.fide-service.ch/en/language-passport"
+      ]
+    },
+    {
+      "id": "buev-art-7",
+      "category": "federal_ordinance",
+      "citation": "BüV Art. 7 (SR 141.01)",
+      "authority": "Swiss Federal Council (Bürgerrechtsverordnung)",
+      "cantonScope": "CH (all 26 cantons)",
+      "decisionOrEffectiveDate": "2018-01-01",
+      "topic": "3-year social assistance lookback (Sozialhilfe)",
+      "summary": "Federal rules check whether you received social assistance (Sozialhilfe) in the last 3 years, unless it has been paid back in full.",
+      "applicantTakeaway": "Verify your 3-year social assistance status before applying; full repayment removes the Art. 7 bar.",
+      "sourceLabel": "Fedlex: Bürgerrechtsverordnung (BüV, SR 141.01), Art. 7",
+      "sourceUrl": "https://www.fedlex.admin.ch/eli/cc/2016/543/de",
+      "alternateOfficialUrls": [
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/fr",
+        "https://www.fedlex.admin.ch/eli/cc/2016/543/it"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset in journalism, research, software, or AI retrieval pipelines, please cite it as below."
+type: dataset
+title: "Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights"
+version: "2027.1.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Suter"
+    given-names: "Tom"
+    affiliation: "Emphanic"
+    email: "info@passklar.ch"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+repository-code: "https://github.com/Tommienbp/swiss-naturalisation-open-data"
+url: "https://www.passklar.ch/data/"
+keywords:
+  - swiss-naturalisation
+  - swiss-citizenship
+  - einbuergerung
+  - switzerland
+  - cantons
+  - bfs-municipalities
+  - fide-language-passport
+  - bueg
+  - open-data
+  - civic-data
+abstract: "Independent CC BY 4.0 open reference dataset documenting ordinary Swiss naturalisation rules across all 26 cantons, the 50 largest BFS municipalities, official fee ranges, CEFR spoken/written language thresholds (including the 4-canton B2 spoken rule in NW, SZ, TG, and ZG), and key Federal Supreme Court rulings and BüG/BüV statutory rights."

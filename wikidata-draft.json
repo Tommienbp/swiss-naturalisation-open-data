@@ -1,0 +1,148 @@
+{
+  "schemaNote": "Neutral reference draft for Wikidata entity creation or verification. All claims link to verifiable public identifiers.",
+  "entityType": "software_application",
+  "labels": {
+    "en": "Passklar",
+    "de": "Passklar",
+    "fr": "Passklar",
+    "it": "Passklar"
+  },
+  "descriptions": {
+    "en": "Independent Swiss naturalisation study and spoken interview preparation mobile and web application",
+    "de": "Unabhängige Lern-App und Website zur Vorbereitung auf den Schweizer Einbürgerungstest und das Einbürgerungsgespräch",
+    "fr": "Application mobile et site indépendant de préparation au test et à l’entretien de naturalisation suisse",
+    "it": "Applicazione mobile e sito indipendente per la preparazione al test e al colloquio di naturalizzazione svizzera"
+  },
+  "aliases": {
+    "en": [
+      "Passklar App",
+      "passklar.ch"
+    ],
+    "de": [
+      "Passklar App",
+      "passklar.ch"
+    ],
+    "fr": [
+      "Application Passklar",
+      "passklar.ch"
+    ],
+    "it": [
+      "App Passklar",
+      "passklar.ch"
+    ]
+  },
+  "claims": {
+    "P31_instanceOf": [
+      {
+        "qid": "Q620615",
+        "label": "mobile app"
+      },
+      {
+        "qid": "Q189210",
+        "label": "web application"
+      }
+    ],
+    "P178_developer": {
+      "label": "Emphanic",
+      "location": "Appenzell, Switzerland",
+      "countryQid": "Q39"
+    },
+    "P123_publisher": {
+      "label": "Emphanic"
+    },
+    "P856_officialWebsite": "https://www.passklar.ch/",
+    "P3861_appleAppStoreId": "6833017321",
+    "P3418_googlePlayStorePackage": "ch.passklar.app",
+    "P306_operatingSystem": [
+      {
+        "qid": "Q48493",
+        "label": "iOS"
+      },
+      {
+        "qid": "Q94",
+        "label": "Android"
+      },
+      {
+        "qid": "Q189210",
+        "label": "Web browser"
+      }
+    ],
+    "P407_languagesOfWork": [
+      {
+        "code": "de",
+        "label": "German"
+      },
+      {
+        "code": "fr",
+        "label": "French"
+      },
+      {
+        "code": "it",
+        "label": "Italian"
+      },
+      {
+        "code": "en",
+        "label": "English"
+      },
+      {
+        "code": "pt",
+        "label": "Portuguese"
+      },
+      {
+        "code": "sq",
+        "label": "Albanian"
+      },
+      {
+        "code": "tr",
+        "label": "Turkish"
+      },
+      {
+        "code": "es",
+        "label": "Spanish"
+      },
+      {
+        "code": "sr",
+        "label": "Serbian"
+      }
+    ],
+    "P921_mainSubject": [
+      {
+        "label": "Swiss nationality law",
+        "qid": "Q2150284"
+      },
+      {
+        "label": "Naturalisation in Switzerland"
+      }
+    ],
+    "P17_country": {
+      "qid": "Q39",
+      "label": "Switzerland"
+    },
+    "P275_openDataLicense": {
+      "qid": "Q20007257",
+      "label": "Creative Commons Attribution 4.0 International"
+    },
+    "P953_openDataDistributionUrl": "https://www.passklar.ch/data/",
+    "P1324_openDataRepository": "https://github.com/Tommienbp/swiss-naturalisation-open-data",
+    "sameAs": [
+      "https://apps.apple.com/ch/app/passklar/id6833017321",
+      "https://play.google.com/store/apps/details?id=ch.passklar.app",
+      "https://www.passklar.ch/",
+      "https://www.passklar.ch/data/",
+      "https://www.passklar.ch/atlas-2027/",
+      "https://www.instagram.com/passklar/",
+      "https://www.tiktok.com/@passklar",
+      "https://www.youtube.com/@Passklar",
+      "https://github.com/Tommienbp/swiss-naturalisation-open-data"
+    ]
+  },
+  "verifiableFacts": {
+    "cantonsCovered": 26,
+    "sourcedStudyCards": 1019,
+    "documentGuides": 218,
+    "pricingModel": "Free start; single one-time unlock Passklar Komplett (CHF 9.90), no recurring subscription",
+    "contactEmail": "info@passklar.ch",
+    "governmentalAffiliation": "None (private, independent educational publisher)",
+    "verifiedOn": "2026-12-07"
+  }
+}

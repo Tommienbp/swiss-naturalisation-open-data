@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "swiss-naturalisation-cantons-2027",
+  "version": "2027.1.0",
+  "title": "Swiss Naturalisation Requirements, Exam Formats, Language Bars and Fees by Canton (2027)",
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "Emphanic",
+  "author": {
+    "name": "Tom Suter",
+    "affiliation": "Emphanic",
+    "contact": "info@passklar.ch",
+    "website": "https://www.passklar.ch/"
+  },
+  "canonicalUrl": "https://www.passklar.ch/data/",
+  "repositoryUrl": "https://github.com/passklar/swiss-naturalisation-open-data",
+  "lastUpdated": "2026-12-07",
+  "disclaimer": "Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.",
+  "federal": {
+    "residenceYears": 10,
+    "recentYearsRequiredInLast5": 3,
+    "youthDoubleCountAgeRange": "8 to 18",
+    "minimumActualCalendarYears": 6,
+    "permitRequiredAtFiling": "C",
+    "cantonalResidenceRangeYears": {
+      "min": 2,
+      "max": 5
+    },
+    "languageFloor": {
+      "spoken": "B1",
+      "written": "A2"
+    },
+    "b2SpokenCantons": [
+      "NW",
+      "SZ",
+      "TG",
+      "ZG"
+    ],
+    "feeSummary": "CHF 100 (married couple CHF 150, minor alone CHF 50).",
+    "feeAdultChf": 100,
+    "feeCoupleChf": 150,
+    "feeMinorAloneChf": 50,
+    "facilitatedFeeChf": 900,
+    "sources": {
+      "sem": "https://www.sem.admin.ch/en/how-do-i-become-a-swiss-citizen",
+      "semDe": "https://www.sem.admin.ch/de/ordentliche-einbuergerung",
+      "bueg": "https://www.fedlex.admin.ch/eli/cc/2016/404/de",
+      "buev": "https://www.fedlex.admin.ch/eli/cc/2016/543/de",
+      "fide": "https://www.fide-service.ch/en/language-passport"
+    }
+  },
+  "cantons": [
+    {
+      "code": "ZH",
+      "name": {
+        "de": "Zürich",
+        "fr": "Zurich",
+        "it": "Zurigo",
+        "en": "Zurich"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Written multiple-choice test on geography, politics and history: 50 questions from a public list of 350.",
+      "passMarkSummary": "Set by the canton; ask your Gemeinde for the current pass mark.",
+      "interviewRoleSummary": "Decided by each Gemeinde. In 2025 about half always held a conversation; some only if questions remain.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 500 (age 25 and over).",
+        "gemeindeFeeText": "Set by each Gemeinde: from about CHF 200 to 2,400. Most charge CHF 400 to 600.",
+        "totalAdultSummary": "About CHF 1,000 to 1,200 for most adults.",
+        "estimatedAdultMinChf": 1000,
+        "estimatedAdultMaxChf": 1200,
+        "notes": [
+          "Age 20 to 24: canton CHF 250, Gemeinde half its fee.",
+          "Under 20: no canton or Gemeinde fee, only the federal fee.",
+          "The knowledge test is paid to the test provider (about CHF 150)."
+        ],
+        "checked": true,
+        "asOf": "2025",
+        "sourceLabel": "Kanton Zürich: Ordentliche Einbürgerung",
+        "sourceUrl": "https://www.zh.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung.html",
+        "alsoSourceUrl": "https://www.bluewin.ch/de/news/schweiz/so-unterschiedlich-sind-die-kosten-fuer-die-einbuergerung-3007233.html"
+      },
+      "factsSourceLabel": "Kanton Zürich: Grundkenntnistest",
+      "factsSourceUrl": "https://www.zh.ch/de/migration-integration/einbuergerung/grundkenntnistest.html",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 34,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/zuerich/",
+        "fr": "https://www.passklar.ch/fr/canton/zurich/",
+        "it": "https://www.passklar.ch/it/cantone/zurigo/",
+        "en": "https://www.passklar.ch/en/canton/zurich/"
+      }
+    },
+    {
+      "code": "BE",
+      "name": {
+        "de": "Bern",
+        "fr": "Berne",
+        "it": "Berna",
+        "en": "Bern"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": "fr",
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Written multiple-choice test at an education centre: 48 questions, 90 minutes.",
+      "passMarkSummary": "29 of 48 questions right.",
+      "interviewRoleSummary": "After the test the Gemeinde holds a conversation, mostly about you and your Gemeinde. Some Gemeinden, such as Belp, also ask about rights, customs and the canton.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,150 (couple CHF 1,725).",
+        "gemeindeFeeText": "Set by each Gemeinde: about CHF 400 to 1,150.",
+        "totalAdultSummary": "About CHF 1,900 to 2,800 for one adult, with the test.",
+        "estimatedAdultMinChf": 1900,
+        "estimatedAdultMaxChf": 2800,
+        "notes": [
+          "The naturalisation test costs CHF 260 to 390.",
+          "Minors applying alone: canton CHF 575.",
+          "Children naturalised with a parent pay no canton or Gemeinde fee."
+        ],
+        "checked": true,
+        "asOf": "2026-05",
+        "sourceLabel": "Stadt Bern: Einbürgerung (fees, June 2024)",
+        "sourceUrl": "https://www.bern.ch/themen/auslanderinnen-und-auslander/einburgerung/downloads/faltbroschure-einburgerung-web.pdf",
+        "alsoSourceUrl": "https://www.einbuergerung.sid.be.ch/content/dam/einbuergerung_sid/dokumente/de/bsig-einbuergerungsverfahren-de.pdf"
+      },
+      "factsSourceLabel": "Kanton Bern: Einbürgerungstest (Muster)",
+      "factsSourceUrl": "https://www.einbuergerung.sid.be.ch/content/dam/einbuergerung_sid/dokumente/de/einbuergerungstest-de.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/bern/",
+        "fr": "https://www.passklar.ch/fr/canton/berne/",
+        "it": "https://www.passklar.ch/it/cantone/berna/",
+        "en": "https://www.passklar.ch/en/canton/bern/"
+      }
+    },
+    {
+      "code": "LU",
+      "name": {
+        "de": "Luzern",
+        "fr": "Lucerne",
+        "it": "Lucerna",
+        "en": "Lucerne"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 3,
+      "cantonalResidenceYearsMax": 3,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No cantonal written test. Knowledge is asked in the conversation with the Gemeinde.",
+      "passMarkSummary": "No score. The commission judges your answers and your integration as a whole.",
+      "interviewRoleSummary": "The conversation is the main check. Gemeinde guides list questions on you, your Gemeinde, the canton and Switzerland.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 350.",
+        "gemeindeFeeText": "Set by each Gemeinde: about CHF 500 to 2,000.",
+        "totalAdultSummary": "About CHF 950 to 2,450 for one adult.",
+        "estimatedAdultMinChf": 950,
+        "estimatedAdultMaxChf": 2450,
+        "notes": [
+          "Some Gemeinden charge nothing for applicants under 25."
+        ],
+        "checked": true,
+        "asOf": "2026-04",
+        "sourceLabel": "Price Supervisor (Preisüberwacher): naturalisation fees, Newsletter 2/2020",
+        "sourceUrl": "https://www.preisueberwacher.admin.ch/dam/pue/de/dokumente/newsletter/newsletter_02_20.pdf.download.pdf/Newsletter_02_20_d.pdf",
+        "alsoSourceUrl": "https://www.stadtluzern.ch/_doc/6915205"
+      },
+      "factsSourceLabel": "Gemeinde Neuenkirch: Leitfaden Einbürgerungsgespräch",
+      "factsSourceUrl": "https://www.neuenkirch.ch/public/upload/assets/2933/Ordentliche%20Einb%C3%BCrgerung%20ausl%C3%A4ndische%20Staatsangeh%C3%B6rige%20Leitfaden%20Einb%C3%BCrgerungsgespr%C3%A4ch.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/luzern/",
+        "fr": "https://www.passklar.ch/fr/canton/lucerne/",
+        "it": "https://www.passklar.ch/it/cantone/lucerna/",
+        "en": "https://www.passklar.ch/en/canton/lucerne/"
+      }
+    },
+    {
+      "code": "UR",
+      "name": {
+        "de": "Uri",
+        "fr": "Uri",
+        "it": "Uri",
+        "en": "Uri"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Civics test at bwz uri, held twice a year, orally only in special cases. Five years of Swiss schooling replace it.",
+      "passMarkSummary": "Not published. Ask bwz uri.",
+      "interviewRoleSummary": "A conversation can follow at the Gemeinde or the canton. Uri publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 500 to 1,500, by effort.",
+        "gemeindeFeeText": "Most Gemeinden charge about the same as the canton.",
+        "totalAdultSummary": "About CHF 1,100 to 3,100 for one adult.",
+        "estimatedAdultMinChf": 1100,
+        "estimatedAdultMaxChf": 3100,
+        "notes": [
+          "The civics test (Staatskundetest) at the bwz uri is paid by the applicant."
+        ],
+        "checked": true,
+        "asOf": "2019-02",
+        "sourceLabel": "Kanton Uri: Merkblatt ordentliche Einbürgerung",
+        "sourceUrl": "https://www.ur.ch/_doc/455587",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Uri: Merkblatt Einbürgerung",
+      "factsSourceUrl": "https://www.ur.ch/_doc/455587",
+      "checkedOn": "2026-11-14",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/uri/",
+        "fr": "https://www.passklar.ch/fr/canton/uri/",
+        "it": "https://www.passklar.ch/it/cantone/uri/",
+        "en": "https://www.passklar.ch/en/canton/uri/"
+      }
+    },
+    {
+      "code": "SZ",
+      "name": {
+        "de": "Schwyz",
+        "fr": "Schwytz",
+        "it": "Svitto",
+        "en": "Schwyz"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "gemeinde",
+      "hasWrittenTest": false,
+      "testFormatSummary": "Each Gemeinde chooses: an exam at the BBZ, a conversation, or both.",
+      "passMarkSummary": "Set by the Gemeinde. Ask your Gemeinde.",
+      "interviewRoleSummary": "Most Gemeinden hold a conversation. Known catalogues run from 24 to 380 questions, often with local questions.",
+      "languageBar": {
+        "spoken": "B2",
+        "written": "B1",
+        "fideAcceptedForSpoken": false,
+        "b2SpokenRequired": true,
+        "acceptedCertificatesNote": "fide stops at B1; recognised B2 certificate required (Goethe, telc, ÖSD, or SDS) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 100 to 500 (couple or family CHF 100 to 1,000). Up to double for a lot of work.",
+        "gemeindeFeeText": "Set by each Gemeinde or Bezirk. Often high: some charge over CHF 2,000.",
+        "totalAdultSummary": "Roughly CHF 1,000 to 3,000 for one adult. Ask your Gemeinde early.",
+        "estimatedAdultMinChf": 1000,
+        "estimatedAdultMaxChf": 3000,
+        "notes": [
+          "The German proof and any knowledge test are paid by the applicant."
+        ],
+        "checked": true,
+        "asOf": "2014-07",
+        "sourceLabel": "Kanton Schwyz: Bürgerrechtsverordnung (SRSZ 110.111), § 20, on LexFind",
+        "sourceUrl": "https://www.lexfind.ch/tol/16664/de",
+        "alsoSourceUrl": "https://www.tuggen.ch/public/upload/assets/66/Merkblatt%20Ordentliche%20Einb%C3%BCrgerung.pdf?fp=5"
+      },
+      "factsSourceLabel": "Kanton Schwyz: Information Einbürgerung",
+      "factsSourceUrl": "https://sz.ch/public/upload/assets/30288/I_Einbuergerung_SZ.pdf?fp=1",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/schwyz/",
+        "fr": "https://www.passklar.ch/fr/canton/schwytz/",
+        "it": "https://www.passklar.ch/it/cantone/svitto/",
+        "en": "https://www.passklar.ch/en/canton/schwyz/"
+      }
+    },
+    {
+      "code": "OW",
+      "name": {
+        "de": "Obwalden",
+        "fr": "Obwald",
+        "it": "Obvaldo",
+        "en": "Obwalden"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Written exam of about 90 minutes at the BWZ Obwalden. The course uses the book \"Die Schweiz verstehen\".",
+      "passMarkSummary": "Not published. Ask the BWZ.",
+      "interviewRoleSummary": "A conversation follows at the Gemeinde, the canton if needed. Obwalden publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,000 (couple CHF 1,600; each child CHF 300; pupils and students CHF 800).",
+        "gemeindeFeeText": "Set by each Gemeinde; in 2016 usually about CHF 1,200.",
+        "totalAdultSummary": "About CHF 2,300 for one adult.",
+        "estimatedAdultMinChf": 2300,
+        "estimatedAdultMaxChf": 2300,
+        "notes": [
+          "The knowledge test at the BWZ costs CHF 50 to 80.",
+          "The optional preparation course costs about CHF 250."
+        ],
+        "checked": true,
+        "asOf": "2026-02",
+        "sourceLabel": "Kanton Obwalden: Ausführungsbestimmungen zur Bürgerrechtsverordnung (GDB 111.211), Art. 11 and 12",
+        "sourceUrl": "https://gdb.ow.ch/app/de/texts_of_law/111.211",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "BWZ Obwalden: Staatsbürgerliche Grundkenntnisse",
+      "factsSourceUrl": "https://weiterbildung.bwz-ow.ch/kurse/staatsbuergerliche-grundkenntnisse-26",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/obwalden/",
+        "fr": "https://www.passklar.ch/fr/canton/obwald/",
+        "it": "https://www.passklar.ch/it/cantone/obvaldo/",
+        "en": "https://www.passklar.ch/en/canton/obwalden/"
+      }
+    },
+    {
+      "code": "NW",
+      "name": {
+        "de": "Nidwalden",
+        "fr": "Nidwald",
+        "it": "Nidvaldo",
+        "en": "Nidwalden"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Knowledge is asked in the conversation with the Gemeinde.",
+      "passMarkSummary": "No score. The Gemeinde judges your answers and your integration as a whole.",
+      "interviewRoleSummary": "Two talks: a fact-finding talk with the cantonal police, then the conversation at the Gemeinde.",
+      "languageBar": {
+        "spoken": "B2",
+        "written": "B1",
+        "fideAcceptedForSpoken": false,
+        "b2SpokenRequired": true,
+        "acceptedCertificatesNote": "fide stops at B1; recognised B2 certificate required (Goethe, telc, ÖSD, or SDS) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,000 to 1,500 (couple CHF 1,300 to 1,800).",
+        "gemeindeFeeText": "CHF 1,400 to 1,600 (couple CHF 2,100 to 2,300).",
+        "totalAdultSummary": "About CHF 2,500 to 3,200 for one adult.",
+        "estimatedAdultMinChf": 2500,
+        "estimatedAdultMaxChf": 3200,
+        "notes": [
+          "A child applying with a parent: canton CHF 200 to 400, Gemeinde CHF 340 to 540."
+        ],
+        "checked": true,
+        "asOf": "2025-01",
+        "sourceLabel": "Kanton Nidwalden: Gebührenverordnung (NG 265.51), Tarif 1.1.1",
+        "sourceUrl": "https://gesetze.nw.ch/app/de/texts_of_law/265.51",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Nidwalden: Merkblatt Abklärungs- und Einbürgerungsgespräch",
+      "factsSourceUrl": "https://www.nw.ch/_docn/193649/NW-507737-v1-EBO_Merkblatt_Abklarungs-_und_Einburgerungsgesprach_vor_GemeindeApril_2019.PDF",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/nidwalden/",
+        "fr": "https://www.passklar.ch/fr/canton/nidwald/",
+        "it": "https://www.passklar.ch/it/cantone/nidvaldo/",
+        "en": "https://www.passklar.ch/en/canton/nidwalden/"
+      }
+    },
+    {
+      "code": "GL",
+      "name": {
+        "de": "Glarus",
+        "fr": "Glaris",
+        "it": "Glarona",
+        "en": "Glarus"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": false,
+      "testFormatSummary": "Oral exam at KBS Glarus on behalf of the canton, after the course or on its own in March or October.",
+      "passMarkSummary": "Not published. Ask KBS Glarus.",
+      "interviewRoleSummary": "A conversation follows at the Gemeinde. Glarus publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "Up to CHF 1,000 per application, by effort (up to CHF 1,500 for a very big file).",
+        "gemeindeFeeText": "By effort, up to CHF 2,100 per person.",
+        "totalAdultSummary": "Up to about CHF 3,200 for one adult.",
+        "estimatedAdultMinChf": 1450,
+        "estimatedAdultMaxChf": 3200,
+        "notes": [],
+        "checked": true,
+        "asOf": "2018-01",
+        "sourceLabel": "Kanton Glarus: Kantonale Bürgerrechtsverordnung (GS I C/12/4), Art. 13",
+        "sourceUrl": "https://gesetze.gl.ch/app/de/texts_of_law/I%20C%2F12%2F4",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "KBS Glarus: Vorbereitungskurs Einbürgerung",
+      "factsSourceUrl": "https://www.kbsglarus.ch/weiterbildung/einbuergerung/vorbereitungskurse-einbuergerung/vorbereitungskurs_einbuergerung",
+      "checkedOn": "2026-11-14",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/glarus/",
+        "fr": "https://www.passklar.ch/fr/canton/glaris/",
+        "it": "https://www.passklar.ch/it/cantone/glarona/",
+        "en": "https://www.passklar.ch/en/canton/glarus/"
+      }
+    },
+    {
+      "code": "ZG",
+      "name": {
+        "de": "Zug",
+        "fr": "Zoug",
+        "it": "Zugo",
+        "en": "Zug"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Without Swiss schooling, a civics conversation with the canton. A self-study course is offered.",
+      "passMarkSummary": "A template for the Bürgergemeinden asks for 70% right in geography and politics. It is undated.",
+      "interviewRoleSummary": "The conversation with the Bürgerrat is the main check, on you, your Gemeinde, the canton and Switzerland.",
+      "languageBar": {
+        "spoken": "B2",
+        "written": "B1",
+        "fideAcceptedForSpoken": false,
+        "b2SpokenRequired": true,
+        "acceptedCertificatesNote": "fide stops at B1; recognised B2 certificate required (Goethe, telc, ÖSD, or SDS) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 600.",
+        "gemeindeFeeText": "Set by each Bürgergemeinde. The town of Zug charges CHF 2,000 (couple or family CHF 2,400).",
+        "totalAdultSummary": "About CHF 2,700 for one adult in the town of Zug.",
+        "estimatedAdultMinChf": 2700,
+        "estimatedAdultMaxChf": 2700,
+        "notes": [
+          "The Bürgergemeinde and the SEM ask for an advance payment."
+        ],
+        "checked": true,
+        "asOf": "2024-07",
+        "sourceLabel": "Federal Council: Einbürgerungen der zweiten Ausländergeneration, report of 5 Nov 2025, section 5",
+        "sourceUrl": "https://www.parlament.ch/centers/eparl/curia/2022/20223397/Bericht%20BR%20D.pdf",
+        "alsoSourceUrl": "https://zg.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung"
+      },
+      "factsSourceLabel": "Kanton Zug: Ordentliche Einbürgerung",
+      "factsSourceUrl": "https://zg.ch/de/migration-integration/einbuergerung/ordentliche-einbuergerung",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/zug/",
+        "fr": "https://www.passklar.ch/fr/canton/zoug/",
+        "it": "https://www.passklar.ch/it/cantone/zugo/",
+        "en": "https://www.passklar.ch/en/canton/zug/"
+      }
+    },
+    {
+      "code": "FR",
+      "name": {
+        "de": "Freiburg",
+        "fr": "Fribourg",
+        "it": "Friburgo",
+        "en": "Fribourg"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": "de",
+      "cantonalResidenceYearsMin": 3,
+      "cantonalResidenceYearsMax": 3,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Knowledge is asked in the interviews. The canton publishes a civic information text to study.",
+      "passMarkSummary": "No score. The commissions judge your answers and your integration as a whole.",
+      "interviewRoleSummary": "Up to two interviews: the commune, then a commission of the Grand Council. One applicant reported an hour at the canton and 15 questions at the commune.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 800 to 1,500.",
+        "gemeindeFeeText": "Set by each commune: CHF 0 to 1,500.",
+        "totalAdultSummary": "About CHF 900 to 3,150 for one file.",
+        "estimatedAdultMinChf": 900,
+        "estimatedAdultMaxChf": 3150,
+        "notes": [
+          "The canton asks for a CHF 200 advance before the procedure goes on."
+        ],
+        "checked": true,
+        "asOf": "2025",
+        "sourceLabel": "Canton de Fribourg: FAQ naturalisation",
+        "sourceUrl": "https://www.fr.ch/vie-quotidienne/permis-de-sejour-et-naturalisation/la-naturalisation/foire-aux-questions-sur-la-naturalisation",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "État de Fribourg: Documentation pour préparer sa naturalisation",
+      "factsSourceUrl": "https://www.fr.ch/vie-quotidienne/permis-de-sejour-et-naturalisation/documentation-pour-preparer-sa-naturalisation",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/freiburg/",
+        "fr": "https://www.passklar.ch/fr/canton/fribourg/",
+        "it": "https://www.passklar.ch/it/cantone/friburgo/",
+        "en": "https://www.passklar.ch/en/canton/fribourg/"
+      }
+    },
+    {
+      "code": "SO",
+      "name": {
+        "de": "Solothurn",
+        "fr": "Soleure",
+        "it": "Soletta",
+        "en": "Solothurn"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 4,
+      "cantonalResidenceYearsMax": 4,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Mandatory course of 20 lessons, then a written exam in two parts: basic knowledge without notes, details with your course notes. At most 1.5 hours.",
+      "passMarkSummary": "An overall grade of 4.0, the average of both parts. You can repeat the exam once without the course.",
+      "interviewRoleSummary": "The Gemeinde asks about the Gemeinde. The Oberamt asks about family, work, Swiss contacts, clubs and money. You fill in a questionnaire first.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "About CHF 1,500 to 2,500, by effort.",
+        "gemeindeFeeText": "About CHF 500 to 3,000.",
+        "totalAdultSummary": "About CHF 2,500 to 6,000 for one adult, with the course.",
+        "estimatedAdultMinChf": 2500,
+        "estimatedAdultMaxChf": 6000,
+        "notes": [
+          "The Neubürgerkurs is required from age 18 and costs CHF 400."
+        ],
+        "checked": true,
+        "asOf": "2026-01",
+        "sourceLabel": "Kanton Solothurn: Informationen zur Einbürgerung 2026",
+        "sourceUrl": "https://so.ch/fileadmin/internet/vwd/vwd-agem/pdf/Buergerrecht/Informationen_zur_Einbuergerung_2026.pdf",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Solothurn: Neubürgerkurse",
+      "factsSourceUrl": "https://so.ch/verwaltung/volkswirtschaftsdepartement/amt-fuer-gemeinden/buergerrecht/neubuergerkurse/",
+      "checkedOn": "2026-11-14",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/solothurn/",
+        "fr": "https://www.passklar.ch/fr/canton/soleure/",
+        "it": "https://www.passklar.ch/it/cantone/soletta/",
+        "en": "https://www.passklar.ch/en/canton/solothurn/"
+      }
+    },
+    {
+      "code": "BS",
+      "name": {
+        "de": "Basel-Stadt",
+        "fr": "Bâle-Ville",
+        "it": "Basilea Città",
+        "en": "Basel-Stadt"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Civics questions are asked in the interview. People schooled in Basel skip them.",
+      "passMarkSummary": "No published score. The commission judges your answers and integration as a whole.",
+      "interviewRoleSummary": "The interview of the Bürgergemeinde is the main check. It is recorded and has a test character.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "Included in the total below.",
+        "gemeindeFeeText": "Included in the total below. Riehen and Bettingen charge more (CHF 1,800 and 1,500 in total).",
+        "totalAdultSummary": "CHF 900 in total in the city of Basel (age 25 and over, since 1 July 2026).",
+        "estimatedAdultMinChf": 900,
+        "estimatedAdultMaxChf": 900,
+        "notes": [
+          "Under 25: no canton or Gemeinde fee, only the federal fee."
+        ],
+        "checked": true,
+        "asOf": "2026-07",
+        "sourceLabel": "Kanton Basel-Stadt: Einbürgerungen werden digital und günstiger (2026)",
+        "sourceUrl": "https://www.bs.ch/medienmitteilungen/jsd/2026-einbuergerungen-werden-digital-und-guenstiger",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Bürgergemeinde der Stadt Basel: Einbürgerungen",
+      "factsSourceUrl": "https://bgbasel.ch/de/einbuergerungen/auslaenderinnen-auslaender.html",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/basel-stadt/",
+        "fr": "https://www.passklar.ch/fr/canton/bale-ville/",
+        "it": "https://www.passklar.ch/it/cantone/basilea-citta/",
+        "en": "https://www.passklar.ch/en/canton/basel-stadt/"
+      }
+    },
+    {
+      "code": "BL",
+      "name": {
+        "de": "Basel-Landschaft",
+        "fr": "Bâle-Campagne",
+        "it": "Basilea Campagna",
+        "en": "Basel-Landschaft"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. A 16-page civics guide helps you prepare. It says: understand, do not learn by heart.",
+      "passMarkSummary": "No score. Both hearings judge your answers and integration as a whole.",
+      "interviewRoleSummary": "Two hearings: the Bürgergemeinde asks geography, history and politics; the canton asks about daily life, clubs and hobbies.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "By effort, at most about CHF 2,000 (CHF 1,000 more in complex cases). Often about CHF 1,500.",
+        "gemeindeFeeText": "By effort, at most about CHF 2,000 (CHF 1,000 more in complex cases).",
+        "totalAdultSummary": "Up to about CHF 4,100 for one adult; often less.",
+        "estimatedAdultMinChf": 1850,
+        "estimatedAdultMaxChf": 4100,
+        "notes": [
+          "The caps follow the consumer price index, so they can rise a little."
+        ],
+        "checked": true,
+        "asOf": "2014-03",
+        "sourceLabel": "Kanton Basel-Landschaft: Bürgerrechtsgesetz §§ 24 and 25",
+        "sourceUrl": "https://bl.clex.ch/app/de/texts_of_law/110",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Leitfaden Staatskunde Basel-Landschaft (September 2024)",
+      "factsSourceUrl": "https://www.lausen.ch/de/verwaltung/dokumente/zentrale-dienste/einbuergerungen/Leitfaden_Staatskunde-BL_Sept2024_Lausen.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/basel-landschaft/",
+        "fr": "https://www.passklar.ch/fr/canton/bale-campagne/",
+        "it": "https://www.passklar.ch/it/cantone/basilea-campagna/",
+        "en": "https://www.passklar.ch/en/canton/basel-landschaft/"
+      }
+    },
+    {
+      "code": "SH",
+      "name": {
+        "de": "Schaffhausen",
+        "fr": "Schaffhouse",
+        "it": "Sciaffusa",
+        "en": "Schaffhausen"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Knowledge and German are judged in one conversation. The city publishes a fact brochure and a civics outline.",
+      "passMarkSummary": "No score. The Gemeinde judges your answers and integration as a whole.",
+      "interviewRoleSummary": "The conversation is the main check. In the city the Stadtrat holds it; other Gemeinden were not checked.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 850.",
+        "gemeindeFeeText": "CHF 1,150 (the same in every Gemeinde).",
+        "totalAdultSummary": "CHF 2,100 for one adult.",
+        "estimatedAdultMinChf": 2100,
+        "estimatedAdultMaxChf": 2100,
+        "notes": [
+          "Optional preparation courses for the conversation are paid by the applicant."
+        ],
+        "checked": true,
+        "asOf": "2023-01",
+        "sourceLabel": "Kanton Schaffhausen: Regierungsrat, citizenship fees from 2023",
+        "sourceUrl": "https://sh.ch/CMS/get/file/4ce2b213-553e-405a-a976-ab8f3fa5ad73",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Stadt Schaffhausen: Einbürgerung",
+      "factsSourceUrl": "https://www.stadt-schaffhausen.ch/dienste/90122",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/schaffhausen/",
+        "fr": "https://www.passklar.ch/fr/canton/schaffhouse/",
+        "it": "https://www.passklar.ch/it/cantone/sciaffusa/",
+        "en": "https://www.passklar.ch/en/canton/schaffhausen/"
+      }
+    },
+    {
+      "code": "AR",
+      "name": {
+        "de": "Appenzell Ausserrhoden",
+        "fr": "Appenzell Rhodes-Extérieures",
+        "it": "Appenzello Esterno",
+        "en": "Appenzell Ausserrhoden"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 3,
+      "cantonalResidenceYearsMax": 3,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Civics test in Trogen before you file the application, after a first talk with the authority.",
+      "passMarkSummary": "Not published. The guideline is only for authorities.",
+      "interviewRoleSummary": "The canton holds the conversation. Ausserrhoden publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,000 (couple CHF 1,500; minor alone CHF 500).",
+        "gemeindeFeeText": "By effort, at most CHF 2,000 per application.",
+        "totalAdultSummary": "About CHF 1,100 to 3,100 for one adult.",
+        "estimatedAdultMinChf": 1100,
+        "estimatedAdultMaxChf": 3100,
+        "notes": [
+          "Each child included in the application adds CHF 150 at the canton."
+        ],
+        "checked": true,
+        "asOf": "2018-01",
+        "sourceLabel": "Kanton Appenzell Ausserrhoden: Merkblatt ordentliche Einbürgerung",
+        "sourceUrl": "https://www.ar.ch/fileadmin/user_upload/Departement_Inneres_Sicherheit/Amt_fuer_Inneres/Buergerrecht/OE_Merkblatt_Odentliche_Einbuergerung_Januar_2018.pdf",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Appenzell Ausserrhoden: Staatskundetest",
+      "factsSourceUrl": "https://ar.ch/verwaltung/departement-inneres-und-sicherheit/amt-fuer-inneres/abteilung-buergerrecht-und-zivilstand/einbuergerungen/staatskundetest/",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/appenzell-ausserrhoden/",
+        "fr": "https://www.passklar.ch/fr/canton/appenzell-rhodes-exterieures/",
+        "it": "https://www.passklar.ch/it/cantone/appenzello-esterno/",
+        "en": "https://www.passklar.ch/en/canton/appenzell-ausserrhoden/"
+      }
+    },
+    {
+      "code": "AI",
+      "name": {
+        "de": "Appenzell Innerrhoden",
+        "fr": "Appenzell Rhodes-Intérieures",
+        "it": "Appenzello Interno",
+        "en": "Appenzell Innerrhoden"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. Knowledge is checked in a hearing, based on the official Handreichung.",
+      "passMarkSummary": "No score. The commission judges your answers and integration as a whole.",
+      "interviewRoleSummary": "Central: the hearing is the main check. Understanding the local dialect is expected.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,000 per adult (age 20 and over).",
+        "gemeindeFeeText": "No separate fee: the canton bills it (in Oberegg half goes to the Bezirk).",
+        "totalAdultSummary": "About CHF 1,100 for one adult.",
+        "estimatedAdultMinChf": 1100,
+        "estimatedAdultMaxChf": 1100,
+        "notes": [
+          "Age 18 and 19: CHF 500. Minors from 16: CHF 200. Each child included: CHF 100.",
+          "If you withdraw before the hearing, you get 80% back."
+        ],
+        "checked": true,
+        "asOf": "2020-01",
+        "sourceLabel": "Appenzell I.Rh.: Verordnung über das Landrecht (VLG) Art. 11",
+        "sourceUrl": "https://ai.clex.ch/app/de/texts_of_law/141.010",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Appenzell I.Rh.: Handreichung Einbürgerung",
+      "factsSourceUrl": "https://www.ai.ch/themen/auslaender/einbuergerung",
+      "checkedOn": "2026-11-14",
+      "cardsInPassklar": 36,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/appenzell-innerrhoden/",
+        "fr": "https://www.passklar.ch/fr/canton/appenzell-rhodes-interieures/",
+        "it": "https://www.passklar.ch/it/cantone/appenzello-interno/",
+        "en": "https://www.passklar.ch/en/canton/appenzell-innerrhoden/"
+      }
+    },
+    {
+      "code": "SG",
+      "name": {
+        "de": "St. Gallen",
+        "fr": "Saint-Gall",
+        "it": "San Gallo",
+        "en": "St. Gallen"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Written test on civics, history and geography, run by an approved provider.",
+      "passMarkSummary": "Not published. Ask the test provider.",
+      "interviewRoleSummary": "An interview with the Einbürgerungsrat follows: your social network, public life, your partner, school. Some Gemeinden add canton questions.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "Up to CHF 2,000; usually about CHF 2,000.",
+        "gemeindeFeeText": "Set by each Gemeinde: about CHF 1,000 to 1,800.",
+        "totalAdultSummary": "About CHF 3,000 to 3,900 for one adult.",
+        "estimatedAdultMinChf": 3000,
+        "estimatedAdultMaxChf": 3900,
+        "notes": [],
+        "checked": true,
+        "asOf": "2023-11",
+        "sourceLabel": "Kanton St. Gallen: Merkblatt ordentliche Einbürgerung (Nov 2023)",
+        "sourceUrl": "https://www.stadtwil.ch/storage/7188959e9ff7cde8db76693cc96a682f84bb2f374d6501bfd30c914c9da244da",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "ARGE Bilang: Staatskundetest St. Gallen",
+      "factsSourceUrl": "https://www.arge.ch/bilang/angebot/einbuergerung-und-staatskunde/staatskundetest",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/st-gallen/",
+        "fr": "https://www.passklar.ch/fr/canton/saint-gall/",
+        "it": "https://www.passklar.ch/it/cantone/san-gallo/",
+        "en": "https://www.passklar.ch/en/canton/st-gallen/"
+      }
+    },
+    {
+      "code": "GR",
+      "name": {
+        "de": "Graubünden",
+        "fr": "Grisons",
+        "it": "Grigioni",
+        "en": "Graubünden"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "gemeinde",
+      "hasWrittenTest": false,
+      "testFormatSummary": "Each Bürgergemeinde chooses a written test or knowledge questions in the conversation.",
+      "passMarkSummary": "Set by the Bürgergemeinde. Ask yours.",
+      "interviewRoleSummary": "A conversation is held in every case. Graubünden publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 100 to 1,300 (up to CHF 2,000 for unusual effort); usually about CHF 1,000 to 1,200.",
+        "gemeindeFeeText": "Set by each Gemeinde: in the larger towns about CHF 1,500 to 1,750.",
+        "totalAdultSummary": "About CHF 2,600 to 3,000 for one adult.",
+        "estimatedAdultMinChf": 2600,
+        "estimatedAdultMaxChf": 3000,
+        "notes": [],
+        "checked": true,
+        "asOf": "2020",
+        "sourceLabel": "Price Supervisor (Preisüberwacher): naturalisation fees, Newsletter 2/2020",
+        "sourceUrl": "https://www.preisueberwacher.admin.ch/dam/pue/de/dokumente/newsletter/newsletter_02_20.pdf.download.pdf/Newsletter_02_20_d.pdf",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "Kanton Graubünden: Ordentliche Einbürgerung",
+      "factsSourceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/afm/dienstleistungen/buergerrecht/Seiten/OrdentlicheEinbuergerungAuslaender.aspx",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/graubuenden/",
+        "fr": "https://www.passklar.ch/fr/canton/grisons/",
+        "it": "https://www.passklar.ch/it/cantone/grigioni/",
+        "en": "https://www.passklar.ch/en/canton/graubuenden/"
+      }
+    },
+    {
+      "code": "AG",
+      "name": {
+        "de": "Aargau",
+        "fr": "Argovie",
+        "it": "Argovia",
+        "en": "Aargau"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Online test at the Gemeinde before you file: 45 questions from a pool of about 330, 40 minutes.",
+      "passMarkSummary": "34 of 45 questions right.",
+      "interviewRoleSummary": "A Gemeinde interview follows: 3 to 5 people, 30 to 40 minutes, about your life, your Gemeinde, work, school, taxes and culture.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 750.",
+        "gemeindeFeeText": "CHF 1,500 (the same in every Gemeinde).",
+        "totalAdultSummary": "CHF 2,350 for one adult, plus CHF 50 for each try at the test.",
+        "estimatedAdultMinChf": 2350,
+        "estimatedAdultMaxChf": 2350,
+        "notes": [
+          "Children included from age 10: canton CHF 375, Gemeinde CHF 750. Younger children: free."
+        ],
+        "checked": true,
+        "asOf": "2024-12",
+        "sourceLabel": "Kanton Aargau: Merkblatt ordentliche Einbürgerung (Dec 2024)",
+        "sourceUrl": "https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/merkblatt.pdf",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "Kanton Aargau: Handbuch, Anhang 2 (Testablauf)",
+      "factsSourceUrl": "https://www.ag.ch/media/kanton-aargau/dvi/dokumente/arp/buergerrecht-und-personenstand/einbuergerungen/handbuch-ordentliche-einbuergerungen/handbuch-anhang-2-hinweise-testablauf.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/aargau/",
+        "fr": "https://www.passklar.ch/fr/canton/argovie/",
+        "it": "https://www.passklar.ch/it/cantone/argovia/",
+        "en": "https://www.passklar.ch/en/canton/aargau/"
+      }
+    },
+    {
+      "code": "TG",
+      "name": {
+        "de": "Thurgau",
+        "fr": "Thurgovie",
+        "it": "Turgovia",
+        "en": "Thurgau"
+      },
+      "officialLanguage": "de",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "gemeinde",
+      "hasWrittenTest": false,
+      "testFormatSummary": "Each Gemeinde chooses a written test, a course certificate or the conversation.",
+      "passMarkSummary": "Set by the Gemeinde. Ask yours.",
+      "interviewRoleSummary": "A conversation about you and your Gemeinde. Some Gemeinden hold it in Swiss German.",
+      "languageBar": {
+        "spoken": "B2",
+        "written": "B1",
+        "fideAcceptedForSpoken": false,
+        "b2SpokenRequired": true,
+        "acceptedCertificatesNote": "fide stops at B1; recognised B2 certificate required (Goethe, telc, ÖSD, or SDS) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 800 (under 18: CHF 400).",
+        "gemeindeFeeText": "Set by each Gemeinde; the larger towns charge about CHF 1,500 to 1,550.",
+        "totalAdultSummary": "About CHF 2,400 for one adult.",
+        "estimatedAdultMinChf": 2400,
+        "estimatedAdultMaxChf": 2400,
+        "notes": [],
+        "checked": true,
+        "asOf": "2023-11",
+        "sourceLabel": "Stadt Frauenfeld: motion on naturalisation fees (Nov 2023), citing the canton tariff",
+        "sourceUrl": "https://www.frauenfeld.ch/public/upload/assets/42399/MO%20Senkung%20Einburgerungsgebuhren.pdf?fp=1",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "Kanton Thurgau: Ordentliche Einbürgerung",
+      "factsSourceUrl": "https://hz.tg.ch/buergerrecht/ordentliche-einbuergerung.html/9059",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/thurgau/",
+        "fr": "https://www.passklar.ch/fr/canton/thurgovie/",
+        "it": "https://www.passklar.ch/it/cantone/turgovia/",
+        "en": "https://www.passklar.ch/en/canton/thurgau/"
+      }
+    },
+    {
+      "code": "TI",
+      "name": {
+        "de": "Tessin",
+        "fr": "Tessin",
+        "it": "Ticino",
+        "en": "Ticino"
+      },
+      "officialLanguage": "it",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Mandatory course, then an electronic test: 44 questions in 75 minutes, in four areas.",
+      "passMarkSummary": "At least 6 of 11 right in each of the four areas.",
+      "interviewRoleSummary": "The commune holds a conversation, the canton if needed. Ticino publishes nothing about what it asks.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 800 (each child in the application CHF 100).",
+        "gemeindeFeeText": "Set by each Comune to cover its costs: about CHF 800 to 1,300.",
+        "totalAdultSummary": "About CHF 1,700 to 2,200 for one adult.",
+        "estimatedAdultMinChf": 1700,
+        "estimatedAdultMaxChf": 2200,
+        "notes": [
+          "The Comune charges its fee even if the answer is no."
+        ],
+        "checked": true,
+        "asOf": "2021-09",
+        "sourceLabel": "Cantone Ticino: Regolamento della legge sulla cittadinanza (RL 141.110), art. 13",
+        "sourceUrl": "https://www3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/pdfatto/atto/7202",
+        "alsoSourceUrl": "https://www.preisueberwacher.admin.ch/dam/pue/de/dokumente/newsletter/newsletter_02_20.pdf.download.pdf/Newsletter_02_20_d.pdf"
+      },
+      "factsSourceLabel": "Cantone Ticino: corsi di formazione alla cittadinanza, procedura",
+      "factsSourceUrl": "https://www.ifc.ti.ch/fileadmin/DFP/IFC/documenti/corsi/23-24P-SOC-014-corsi-di-formazione-alla-cittadinanza-procedura-certificativa.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/tessin/",
+        "fr": "https://www.passklar.ch/fr/canton/tessin/",
+        "it": "https://www.passklar.ch/it/cantone/ticino/",
+        "en": "https://www.passklar.ch/en/canton/ticino/"
+      }
+    },
+    {
+      "code": "VD",
+      "name": {
+        "de": "Waadt",
+        "fr": "Vaud",
+        "it": "Vaud",
+        "en": "Vaud"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Paper test at the commune: 48 questions from a public list of 160, 60 minutes.",
+      "passMarkSummary": "33 of 48 questions right.",
+      "interviewRoleSummary": "A hearing at the commune, 30 minutes at most, about you. Knowledge counts as already checked by the test.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 450, plus CHF 75 for the identity check.",
+        "gemeindeFeeText": "Set by each commune: CHF 100 to 400.",
+        "totalAdultSummary": "About CHF 725 to 1,025 for one adult.",
+        "estimatedAdultMinChf": 725,
+        "estimatedAdultMaxChf": 1025,
+        "notes": [
+          "Family file: canton CHF 550 plus CHF 75, commune CHF 200 to 500."
+        ],
+        "checked": true,
+        "asOf": "2025",
+        "sourceLabel": "Canton de Vaud: Émoluments naturalisation",
+        "sourceUrl": "https://www.vd.ch/population/population-etrangere/naturalisation/emoluments",
+        "alsoSourceUrl": null
+      },
+      "factsSourceLabel": "État de Vaud: Test de connaissances",
+      "factsSourceUrl": "https://www.vd.ch/population/population-etrangere/naturalisation/demande-de-naturalisation-ordinaire/test-de-connaissances",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 34,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/waadt/",
+        "fr": "https://www.passklar.ch/fr/canton/vaud/",
+        "it": "https://www.passklar.ch/it/cantone/vaud/",
+        "en": "https://www.passklar.ch/en/canton/vaud/"
+      }
+    },
+    {
+      "code": "VS",
+      "name": {
+        "de": "Wallis",
+        "fr": "Valais",
+        "it": "Vallese",
+        "en": "Valais"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": "de",
+      "cantonalResidenceYearsMin": 5,
+      "cantonalResidenceYearsMax": 5,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No separate written test found. The canton publishes a questionnaire with answers to prepare.",
+      "passMarkSummary": "Not published.",
+      "interviewRoleSummary": "A hearing at the commune is the main check: background, local life, motivation, commune, canton, Switzerland. A cantonal hearing in Sion follows.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 600 (family CHF 1,000), plus a CHF 55 health stamp.",
+        "gemeindeFeeText": "Set by each commune: in the larger towns about CHF 1,000.",
+        "totalAdultSummary": "About CHF 1,750 for one adult in a larger town.",
+        "estimatedAdultMinChf": 1750,
+        "estimatedAdultMaxChf": 1750,
+        "notes": [],
+        "checked": true,
+        "asOf": "2025",
+        "sourceLabel": "Canton du Valais: Naturalisation ordinaire",
+        "sourceUrl": "https://www.vs.ch/fr/web/spm/naturalisation-ordinaire1",
+        "alsoSourceUrl": "https://www.comparis.ch/neu-in-der-schweiz/leben/einbuergerung-kosten"
+      },
+      "factsSourceLabel": "État du Valais: Naturalisation ordinaire",
+      "factsSourceUrl": "https://www.vs.ch/fr/web/spm/naturalisation-ordinaire1",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/wallis/",
+        "fr": "https://www.passklar.ch/fr/canton/valais/",
+        "it": "https://www.passklar.ch/it/cantone/vallese/",
+        "en": "https://www.passklar.ch/en/canton/valais/"
+      }
+    },
+    {
+      "code": "NE",
+      "name": {
+        "de": "Neuenburg",
+        "fr": "Neuchâtel",
+        "it": "Neuchâtel",
+        "en": "Neuchâtel"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "Oral test in the cantonal interview: 16 questions from a complete public list with answers (update of June 2026), four each on geography, history, politics and social life, at least one per theme about Neuchâtel.",
+      "passMarkSummary": "10 of 16 questions right.",
+      "interviewRoleSummary": "The cantonal interview is the main check, with the oral questions and questions about you. The commune may add its own.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,500 (couple CHF 1,900; minor alone CHF 650).",
+        "gemeindeFeeText": "CHF 150 (couple CHF 200), the same in every commune.",
+        "totalAdultSummary": "About CHF 1,750 for one adult.",
+        "estimatedAdultMinChf": 1750,
+        "estimatedAdultMaxChf": 1750,
+        "notes": [
+          "Children included in a parent’s application pay nothing."
+        ],
+        "checked": true,
+        "asOf": "2024-09",
+        "sourceLabel": "Canton de Neuchâtel: Règlement d’exécution de la loi sur le droit de cité (RSN 131.1), art. 16",
+        "sourceUrl": "https://rsn.ne.ch/DATA/program/books/rsne/pdf/1311.pdf",
+        "alsoSourceUrl": "https://www.parlament.ch/centers/eparl/curia/2022/20223397/Bericht%20BR%20D.pdf"
+      },
+      "factsSourceLabel": "Canton de Neuchâtel: Questionnaire avec réponses (mise à jour juin 2026)",
+      "factsSourceUrl": "https://www.ne.ch/sites/default/files/2026-01/Questionnaire%20avec%20r%C3%A9ponse%20%C3%A9dition%20Janvier%202026.pdf",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 34,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/neuenburg/",
+        "fr": "https://www.passklar.ch/fr/canton/neuchatel/",
+        "it": "https://www.passklar.ch/it/cantone/neuchatel/",
+        "en": "https://www.passklar.ch/en/canton/neuchatel/"
+      }
+    },
+    {
+      "code": "GE",
+      "name": {
+        "de": "Genf",
+        "fr": "Genève",
+        "it": "Ginevra",
+        "en": "Geneva"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "test",
+      "hasWrittenTest": true,
+      "testFormatSummary": "Test on a tablet at the cantonal office: 45 questions drawn from a closed bank of 130. Five study modules and a quiz help you prepare.",
+      "passMarkSummary": "Not published. In 2025, 38 of 2,492 candidates failed.",
+      "interviewRoleSummary": "A short interview at the canton, the commune if needed, about you, local events and news. One applicant reported 15 to 20 minutes, online.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 1,250 (age 25 and over); CHF 850 (age 18 to 24).",
+        "gemeindeFeeText": "No commune fee.",
+        "totalAdultSummary": "CHF 1,350 for one adult over 25.",
+        "estimatedAdultMinChf": 1350,
+        "estimatedAdultMaxChf": 1350,
+        "notes": [
+          "Minors aged 11 to 17: CHF 300. Couple over 25: CHF 2,000."
+        ],
+        "checked": true,
+        "asOf": "2025-12",
+        "sourceLabel": "Canton de Genève (OCPM): Aperçu de la procédure de naturalisation",
+        "sourceUrl": "https://www.ge.ch/document/30386/telecharger",
+        "alsoSourceUrl": "https://www.bluewin.ch/de/news/schweiz/so-unterschiedlich-sind-die-kosten-fuer-die-einbuergerung-3007233.html"
+      },
+      "factsSourceLabel": "Canton de Genève: Connaître la Suisse et Genève",
+      "factsSourceUrl": "https://www.ge.ch/connaitre-suisse-geneve",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/genf/",
+        "fr": "https://www.passklar.ch/fr/canton/geneve/",
+        "it": "https://www.passklar.ch/it/cantone/ginevra/",
+        "en": "https://www.passklar.ch/en/canton/geneva/"
+      }
+    },
+    {
+      "code": "JU",
+      "name": {
+        "de": "Jura",
+        "fr": "Jura",
+        "it": "Giura",
+        "en": "Jura"
+      },
+      "officialLanguage": "fr",
+      "secondLanguage": null,
+      "cantonalResidenceYearsMin": 2,
+      "cantonalResidenceYearsMax": 2,
+      "knowledgeCheckMode": "hearing",
+      "hasWrittenTest": false,
+      "testFormatSummary": "No written test. One interview with a questionnaire on geography, history, civics and general knowledge.",
+      "passMarkSummary": "Not published.",
+      "interviewRoleSummary": "The interview is the main check, on Switzerland, the Jura, your commune and you.",
+      "languageBar": {
+        "spoken": "B1",
+        "written": "A2",
+        "fideAcceptedForSpoken": true,
+        "b2SpokenRequired": false,
+        "acceptedCertificatesNote": "fide language passport covers B1 spoken and A2 written (Goethe, telc, DELF, CELI also recognised on SEM list) unless exempt under BüV Art. 6 para. 2."
+      },
+      "fees": {
+        "federalAdultChf": 100,
+        "federalCoupleChf": 150,
+        "federalMinorAloneChf": 50,
+        "cantonFeeText": "CHF 500 to 1,000 (under 25: CHF 200).",
+        "gemeindeFeeText": "Set by each commune: on average CHF 0 to 600.",
+        "totalAdultSummary": "About CHF 600 to 1,700 for one adult.",
+        "estimatedAdultMinChf": 600,
+        "estimatedAdultMaxChf": 1700,
+        "notes": [],
+        "checked": true,
+        "asOf": "2024-07",
+        "sourceLabel": "Federal Council: Einbürgerungen der zweiten Ausländergeneration, report of 5 Nov 2025, section 5",
+        "sourceUrl": "https://www.parlament.ch/centers/eparl/curia/2022/20223397/Bericht%20BR%20D.pdf",
+        "alsoSourceUrl": "https://www.guidesocial.ch/fr/fiche/109"
+      },
+      "factsSourceLabel": "Canton du Jura: Naturalisation ordinaire",
+      "factsSourceUrl": "https://www.jura.ch/fr/Autorites/Administration/DSJP/SPOP/Naturalisations/Naturalisation-ordinaire/Naturalisation-ordinaire.html",
+      "checkedOn": "2026-11-10",
+      "cardsInPassklar": 30,
+      "passklarUrls": {
+        "de": "https://www.passklar.ch/kanton/jura/",
+        "fr": "https://www.passklar.ch/fr/canton/jura/",
+        "it": "https://www.passklar.ch/it/cantone/giura/",
+        "en": "https://www.passklar.ch/en/canton/jura/"
+      }
+    }
+  ]
+}

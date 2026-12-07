@@ -1,0 +1,339 @@
+{
+  "profile": "tabular-data-package",
+  "name": "swiss-naturalisation-open-data-2027",
+  "title": "Swiss Naturalisation Open Data (2027)",
+  "description": "CC BY 4.0 civic reference dataset covering all 26 Swiss cantons, Top 50 BFS municipalities, official naturalisation fee ranges, CEFR language bars, and Swiss statutory rights and court rulings.",
+  "version": "2027.1.0",
+  "homepage": "https://www.passklar.ch/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Tom Suter",
+      "organization": "Emphanic",
+      "email": "info@passklar.ch",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "State Secretariat for Migration (SEM)",
+      "path": "https://www.sem.admin.ch/en/how-do-i-become-a-swiss-citizen"
+    },
+    {
+      "title": "Fedlex: Swiss Citizenship Act (BüG, SR 141.0)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2016/404/de"
+    },
+    {
+      "title": "Fedlex: Swiss Citizenship Ordinance (BüV, SR 141.01)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2016/543/de"
+    },
+    {
+      "title": "Swiss Federal Statistical Office (BFS) Municipality Registry",
+      "path": "https://www.bfs.admin.ch/bfs/de/home/grundlagen/agvch.html"
+    },
+    {
+      "title": "Swiss Federal Supreme Court (BGE 146 I 49)",
+      "path": "https://www.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=atf%3A%2F%2F146-I-49%3Ade"
+    }
+  ],
+  "keywords": [
+    "switzerland",
+    "citizenship",
+    "naturalisation",
+    "cantons",
+    "bfs",
+    "open-data",
+    "civic-data"
+  ],
+  "resources": [
+    {
+      "name": "cantons-2027-csv",
+      "path": "cantons-2027.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "All 26 Swiss cantons naturalisation residency, exam format, CEFR language bar, and adult fee ranges.",
+      "schema": {
+        "fields": [
+          {
+            "name": "code",
+            "type": "string"
+          },
+          {
+            "name": "name_de",
+            "type": "string"
+          },
+          {
+            "name": "name_fr",
+            "type": "string"
+          },
+          {
+            "name": "name_it",
+            "type": "string"
+          },
+          {
+            "name": "name_en",
+            "type": "string"
+          },
+          {
+            "name": "official_language",
+            "type": "string"
+          },
+          {
+            "name": "second_language",
+            "type": "string"
+          },
+          {
+            "name": "residence_years_min",
+            "type": "integer"
+          },
+          {
+            "name": "residence_years_max",
+            "type": "integer"
+          },
+          {
+            "name": "knowledge_check_mode",
+            "type": "string"
+          },
+          {
+            "name": "has_written_test",
+            "type": "boolean"
+          },
+          {
+            "name": "cefr_spoken",
+            "type": "string"
+          },
+          {
+            "name": "cefr_written",
+            "type": "string"
+          },
+          {
+            "name": "fide_accepted",
+            "type": "boolean"
+          },
+          {
+            "name": "b2_spoken_required",
+            "type": "boolean"
+          },
+          {
+            "name": "federal_fee_adult_chf",
+            "type": "integer"
+          },
+          {
+            "name": "fee_canton_text",
+            "type": "string"
+          },
+          {
+            "name": "fee_gemeinde_text",
+            "type": "string"
+          },
+          {
+            "name": "fee_total_summary",
+            "type": "string"
+          },
+          {
+            "name": "fee_adult_min_chf",
+            "type": "integer"
+          },
+          {
+            "name": "fee_adult_max_chf",
+            "type": "integer"
+          },
+          {
+            "name": "fee_as_of",
+            "type": "string"
+          },
+          {
+            "name": "fee_source_url",
+            "type": "string"
+          },
+          {
+            "name": "facts_source_url",
+            "type": "string"
+          },
+          {
+            "name": "checked_on",
+            "type": "string"
+          },
+          {
+            "name": "passklar_url_en",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cantons-2027-json",
+      "path": "cantons-2027.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Structured JSON version of the 26-canton Swiss naturalisation reference dataset with federal baseline metadata."
+    },
+    {
+      "name": "municipalities-top50-2027-csv",
+      "path": "municipalities-top50-2027.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Top 50 Swiss BFS municipalities with BFS ID, canton, district, legislative body, and official URLs.",
+      "schema": {
+        "fields": [
+          {
+            "name": "bfs_nr",
+            "type": "integer"
+          },
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "canton",
+            "type": "string"
+          },
+          {
+            "name": "canton_name_de",
+            "type": "string"
+          },
+          {
+            "name": "canton_name_en",
+            "type": "string"
+          },
+          {
+            "name": "language",
+            "type": "string"
+          },
+          {
+            "name": "bilingual",
+            "type": "boolean"
+          },
+          {
+            "name": "district",
+            "type": "string"
+          },
+          {
+            "name": "legislative_type",
+            "type": "string"
+          },
+          {
+            "name": "legislative_body",
+            "type": "string"
+          },
+          {
+            "name": "cantonal_residence_years_min",
+            "type": "integer"
+          },
+          {
+            "name": "cefr_spoken",
+            "type": "string"
+          },
+          {
+            "name": "cefr_written",
+            "type": "string"
+          },
+          {
+            "name": "fide_accepted",
+            "type": "boolean"
+          },
+          {
+            "name": "official_url",
+            "type": "string"
+          },
+          {
+            "name": "passklar_url_de",
+            "type": "string"
+          },
+          {
+            "name": "passklar_url_en",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "municipalities-top50-2027-json",
+      "path": "municipalities-top50-2027.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Structured JSON version of the Top 50 Swiss BFS municipalities naturalisation context dataset."
+    },
+    {
+      "name": "citizenship-rights-rulings-csv",
+      "path": "citizenship-rights-rulings.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "Federal Supreme Court decisions (BGE 146 I 49, BGer 1D_3/2026), cantonal rulings, and BüG/BüV statutory rights.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "citation",
+            "type": "string"
+          },
+          {
+            "name": "authority",
+            "type": "string"
+          },
+          {
+            "name": "canton_scope",
+            "type": "string"
+          },
+          {
+            "name": "decision_or_effective_date",
+            "type": "string"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "summary",
+            "type": "string"
+          },
+          {
+            "name": "applicant_takeaway",
+            "type": "string"
+          },
+          {
+            "name": "source_label",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "citizenship-rights-rulings-json",
+      "path": "citizenship-rights-rulings.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "description": "Structured JSON dataset of Swiss naturalisation statutory rights, court rulings, and DE/FR/IT boundary phrases."
+    }
+  ]
+}

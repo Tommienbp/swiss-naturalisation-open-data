@@ -1,0 +1,49 @@
+{
+  "title": "Swiss Naturalisation Open Data (2027)",
+  "id": "passklar/swiss-naturalisation-open-data-2027",
+  "subtitle": "All 26 Swiss cantons, Top 50 BFS municipalities, official fee ranges, CEFR B1/B2 language bars, and BGE 146 I 49 / BüG statutory rights (CC BY 4.0).",
+  "description": "Independent CC BY 4.0 reference dataset compiled from verified Swiss government (.ch) sources by Emphanic (Passklar). Includes all 26 cantons (residence years under Art. 18 BüG, written test vs oral interview format, fide B1/A2 vs B2 spoken trap in NW/SZ/TG/ZG, federal/cantonal/municipal fee ranges), the 50 largest BFS municipalities, and structured Swiss Federal Supreme Court rulings (BGE 146 I 49) and statutory rights (BüG Art. 9, 11, 12, 16, 18, 33, 35; BüV Art. 2, 6, 7). Canonical upstream: https://www.passklar.ch/data/.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "switzerland",
+    "citizenship",
+    "government",
+    "law",
+    "europe",
+    "public sector",
+    "demographics"
+  ],
+  "collaborators": [],
+  "data": [],
+  "resources": [
+    {
+      "path": "cantons-2027.csv",
+      "description": "All 26 Swiss cantons naturalisation residence years, exam format, CEFR bar, and fee ranges (2027)."
+    },
+    {
+      "path": "cantons-2027.json",
+      "description": "Nested JSON version of the 26-canton dataset with federal rules and official URLs."
+    },
+    {
+      "path": "municipalities-top50-2027.csv",
+      "description": "Top 50 Swiss BFS municipalities with BFS number, legislative body, and official URLs."
+    },
+    {
+      "path": "municipalities-top50-2027.json",
+      "description": "Structured JSON version of the Top 50 Swiss BFS municipalities dataset."
+    },
+    {
+      "path": "citizenship-rights-rulings.csv",
+      "description": "Swiss Federal Supreme Court rulings (BGE 146 I 49) and BüG/BüV statutory rights."
+    },
+    {
+      "path": "citizenship-rights-rulings.json",
+      "description": "Structured JSON dataset of Swiss naturalisation rights, court rulings, and polite boundary phrases."
+    }
+  ]
+}
