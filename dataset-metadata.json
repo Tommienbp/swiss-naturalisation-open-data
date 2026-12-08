@@ -1,6 +1,6 @@
 {
   "title": "Swiss Naturalisation Open Data (2027)",
-  "id": "passklar/swiss-naturalisation-open-data-2027",
+  "id": "emphanic/swiss-naturalisation-open-data-2027",
   "subtitle": "All 26 Swiss cantons, Top 50 BFS municipalities, official fee ranges, CEFR B1/B2 language bars, and BGE 146 I 49 / BüG statutory rights (CC BY 4.0).",
   "description": "Independent CC BY 4.0 reference dataset compiled from verified Swiss government (.ch) sources by Emphanic (Passklar). Includes all 26 cantons (residence years under Art. 18 BüG, written test vs oral interview format, fide B1/A2 vs B2 spoken trap in NW/SZ/TG/ZG, federal/cantonal/municipal fee ranges), the 50 largest BFS municipalities, and structured Swiss Federal Supreme Court rulings (BGE 146 I 49) and statutory rights (BüG Art. 9, 11, 12, 16, 18, 33, 35; BüV Art. 2, 6, 7). Canonical upstream: https://www.passklar.ch/data/.",
   "isPrivate": false,

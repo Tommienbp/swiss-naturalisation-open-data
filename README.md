@@ -6,6 +6,7 @@
 Structured, source-verified open dataset covering **all 26 Swiss cantons**, the **50 largest Swiss municipalities (BFS registry)**, and **federal statutory rights and key court rulings** for ordinary Swiss naturalisation (citizenship) in 2027.
 
 - **Permanent Academic DOI (Zenodo / CERN):** [10.5281/zenodo.24951348](https://doi.org/10.5281/zenodo.24951348) (all versions) · [10.5281/zenodo.24951349](https://doi.org/10.5281/zenodo.24951349) (v2027.1.1)
+- **Kaggle Public Mirror:** [https://www.kaggle.com/datasets/emphanic/swiss-naturalisation-open-data-2027](https://www.kaggle.com/datasets/emphanic/swiss-naturalisation-open-data-2027)
 - **Canonical upstream & live web edition:** [https://www.passklar.ch/data/](https://www.passklar.ch/data/) (interactive Atlas: [https://www.passklar.ch/atlas-2027/](https://www.passklar.ch/atlas-2027/))
 - **Publisher & Maintainer:** Emphanic (Passklar), Appenzell, Switzerland · [info@passklar.ch](mailto:info@passklar.ch)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
