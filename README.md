@@ -3,14 +3,15 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24951348.svg)](https://doi.org/10.5281/zenodo.24951348)
 
-Structured, source-verified open dataset covering **all 26 Swiss cantons**, the **50 largest Swiss municipalities (BFS registry)**, and **federal statutory rights and key court rulings** for ordinary Swiss naturalisation (citizenship) in 2027.
+Structured, source-verified open dataset covering **all 26 Swiss cantons**, the **50 largest Swiss municipalities (BFS registry)**, **official BFS STATPOP 2021-2025 naturalisation totals**, the **28 February 2027 Popular Initiative ("Demokratie-Initiative", Art. 38 BV)**, **Swiss CEFR language requirements (C-Permit vs ordinary naturalisation)**, and **federal statutory rights and key court rulings** for Swiss naturalisation (citizenship) in 2027.
 
-- **Permanent Academic DOI (Zenodo / CERN):** [10.5281/zenodo.24951348](https://doi.org/10.5281/zenodo.24951348) (all versions) · [10.5281/zenodo.24951349](https://doi.org/10.5281/zenodo.24951349) (v2027.1.1)
+- **Permanent Academic DOI (Zenodo / CERN):** [10.5281/zenodo.24951348](https://doi.org/10.5281/zenodo.24951348) (all versions, resolves to latest) · [10.5281/zenodo.24951349](https://doi.org/10.5281/zenodo.24951349) (v2027.1.1 archive)
+- **GitHub Public Repository:** [https://github.com/Tommienbp/swiss-naturalisation-open-data](https://github.com/Tommienbp/swiss-naturalisation-open-data)
 - **Kaggle Public Mirror:** [https://www.kaggle.com/datasets/emphanic/swiss-naturalisation-open-data-2027](https://www.kaggle.com/datasets/emphanic/swiss-naturalisation-open-data-2027)
 - **Canonical upstream & live web edition:** [https://www.passklar.ch/data/](https://www.passklar.ch/data/) (interactive Atlas: [https://www.passklar.ch/atlas-2027/](https://www.passklar.ch/atlas-2027/))
 - **Publisher & Maintainer:** Emphanic (Passklar), Appenzell, Switzerland · [info@passklar.ch](mailto:info@passklar.ch)
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
-- **Last verified export:** 2026-12-07 (Version 2027.1.1)
+- **Last verified export:** 2026-12-07 (Version 2027.1.2)
 - **Independence disclaimer:** Independent educational open dataset compiled from public Swiss federal, cantonal, and municipal sources by Emphanic (Passklar). Not affiliated with the Swiss Confederation, any canton, or any municipality. Informational summary only; official naturalisation decisions always rest with the municipality, canton, and SEM.
 
 ## Dataset Files
@@ -22,7 +23,7 @@ Structured, source-verified open dataset covering **all 26 Swiss cantons**, the 
 | `citizenship-rights-rulings.json` / `citizenship-rights-rulings.csv` | JSON, CSV | 16 | Structured Swiss Federal Supreme Court rulings (`BGE 146 I 49`, `BGer 1D_3/2026`), cantonal administrative court decisions, and federal statutory rights (`BüG Art. 9/11/12/16/18/33/35`, `BüV Art. 2/6/7`) |
 | `CITATION.cff` | CFF 1.2.0 | 1 | Academic citation metadata for GitHub and automatic Zenodo DOI minting |
 | `datapackage.json` | Frictionless | 6 resources | Standard tabular data package descriptor for HuggingFace, Open Data portals, and Python/R loaders |
-| `dataset-metadata.json` | Kaggle CLI | 1 | Ready-to-push Kaggle dataset metadata |
+| `dataset-metadata.json` | Kaggle CLI | 1 | Public Kaggle dataset metadata |
 | `wikidata-draft.json` | JSON | 1 | Structured reference facts and external IDs for Wikidata entity verification |
 
 ## Key Federal Baseline (SEM / BüG / BüV)
@@ -104,6 +105,69 @@ The Swiss `fide` language passport only certifies up to **B1**. Applicants in Ni
 
 ---
 
+## Table 4: 28 February 2027 Popular Initiative ("Demokratie-Initiative", Art. 38 BV) and Official BFS STATPOP 2021-2025 Totals
+
+*Politically neutral factual summary compiled from official Swiss federal sources ([admin.ch](https://www.admin.ch/gov/en/start/documentation/votes.html), [Federal Chancellery dossier](https://www.bk.admin.ch/ch/d/pore/vi/vis541.html), [BBl 2025 3372](https://www.fedlex.admin.ch/eli/fga/2025/3372/de), [BBl 2026 2714](https://www.fedlex.admin.ch/eli/fga/2026/2714/de)). Emphanic (Passklar) takes no Ja or Nein stance on the 28 February 2027 federal vote.*
+
+### 4a. Neutral Status-Quo vs Initiative Matrix (2027-02-28)
+
+| Dimension | Current Law (Status Quo: BüG / BüV) | Popular Initiative ("Demokratie-Initiative", Art. 38 BV) |
+|---|---|---|
+| Governance levels | 3 levels: Confederation (SEM), 26 cantons, and municipalities (Gemeinden) | Uniform federal competence for ordinary naturalisation (amending Art. 38 Federal Constitution) |
+| Federal residence and permit | 10 years in Switzerland (3 of last 5; ages 8 to 18 count double, minimum 6 real years) plus Permit C | 5 years lawful residence in Switzerland (no mandatory Permit C requirement) |
+| Cantonal and municipal residence | 2 to 5 years in canton (and often municipality) depending on cantonal law (Art. 18 BüG) | No separate cantonal or municipal residence hurdle in ordinary naturalisation |
+| Language and integration | Federal floor B1 spoken / A2 written (Art. 6 BüV); 4 cantons (NW, SZ, TG, ZG) require B2 spoken / B1 written | Basic knowledge of a national language plus no long-term prison sentence and no threat to internal or external security |
+| Fees / Federal authorities' recommendation | CHF 100 federal fee plus cantonal and municipal cost-covering fees (roughly CHF 600 to CHF 6,000 for one adult) | Federal Council and Parliament recommended rejection without counter-proposal (BBl 2025 3372, BBl 2026 2714) |
+
+### 4b. Official BFS STATPOP Naturalisations by Canton (2021-2025)
+
+Source: [BFS STAT-TAB `px-x-0103030100_102`](https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_102/px-x-0103030100_102/px-x-0103030100_102.px/). Switzerland recorded **40'672** naturalisations in 2025, compared with **36'994** in 2021 (**+9.9%** over 5 years).
+
+| Code | Canton | 2021 | 2022 | 2023 | 2024 | 2025 | 5-Yr Change |
+|---|---|---:|---:|---:|---:|---:|---:|
+| ZH | Zurich | 9'786 | 10'614 | 8'834 | 9'673 | 10'817 | +10.5% |
+| BE | Bern | 2'185 | 3'614 | 2'825 | 3'198 | 3'491 | +59.8% |
+| LU | Lucerne | 1'165 | 1'402 | 1'203 | 1'461 | 1'311 | +12.5% |
+| UR | Uri | 47 | 58 | 47 | 52 | 63 | +34.0% |
+| SZ | Schwyz | 457 | 518 | 485 | 536 | 416 | -9.0% |
+| OW | Obwalden | 48 | 52 | 70 | 53 | 37 | -22.9% |
+| NW | Nidwalden | 66 | 72 | 70 | 92 | 99 | +50.0% |
+| GL | Glarus | 123 | 67 | 133 | 76 | 123 | 0.0% |
+| ZG | Zug | 514 | 838 | 812 | 738 | 755 | +46.9% |
+| FR | Fribourg | 1'224 | 676 | 1'203 | 715 | 992 | -19.0% |
+| SO | Solothurn | 620 | 993 | 823 | 877 | 751 | +21.1% |
+| BS | Basel-Stadt | 1'279 | 1'543 | 1'364 | 1'289 | 1'465 | +14.5% |
+| BL | Basel-Landschaft | 1'035 | 1'117 | 906 | 1'049 | 1'212 | +17.1% |
+| SH | Schaffhausen | 291 | 445 | 334 | 377 | 419 | +44.0% |
+| AR | Appenzell Ausserrhoden | 92 | 127 | 87 | 75 | 134 | +45.7% |
+| AI | Appenzell Innerrhoden | 19 | 2 | 3 | 7 | 11 | -42.1% |
+| SG | St. Gallen | 2'236 | 2'012 | 1'459 | 1'774 | 2'110 | -5.6% |
+| GR | Graubünden | 385 | 440 | 415 | 442 | 730 | +89.6% |
+| AG | Aargau | 2'346 | 2'875 | 2'733 | 2'642 | 3'335 | +42.2% |
+| TG | Thurgau | 949 | 765 | 1'258 | 844 | 992 | +4.5% |
+| TI | Ticino | 1'379 | 1'831 | 837 | 1'583 | 1'132 | -17.9% |
+| VD | Vaud | 6'624 | 6'563 | 8'947 | 5'364 | 5'327 | -19.6% |
+| VS | Valais | 958 | 966 | 1'019 | 932 | 1'162 | +21.3% |
+| NE | Neuchâtel | 622 | 584 | 590 | 547 | 802 | +28.9% |
+| GE | Geneva | 2'391 | 3'155 | 4'583 | 5'308 | 2'830 | +18.4% |
+| JU | Jura | 153 | 157 | 161 | 208 | 156 | +2.0% |
+| **CH** | **Switzerland Total** | **36'994** | **41'486** | **41'201** | **39'912** | **40'672** | **+9.9%** |
+
+---
+
+## Table 5: Swiss CEFR Language Requirements Matrix (C-Permit vs Ordinary Naturalisation)
+
+Official Swiss CEFR spoken and written thresholds across settlement permits (Permit C) and ordinary naturalisation. Note the ***fide* B1 ceiling**: the Swiss *fide* language passport certifies up to **B1** only. In the 4 higher-bar cantons (**NW, SZ, TG, ZG**), *fide* is not sufficient for ordinary naturalisation; applicants who are not exempt under Art. 6 para. 2 BüV need a recognised **B2** certificate (such as Goethe, telc, ÖSD, SDS, DELF/DALF, CELI, or CILS).
+
+| Pathway | Residence Baseline | Spoken CEFR | Written CEFR | Legal Basis | *fide* Accepted? | Notes and Recognised Certificates |
+|---|---|---|---|---|---|---|
+| Early 5-yr C-Permit (vorzeitige Niederlassungsbewilligung) | 5 yrs (Permit B + integration) | **B1** | **A1** | [Art. 34 para. 4 AIG](https://www.fedlex.admin.ch/eli/cc/2007/758/de), [Art. 62 para. 1 VZAE](https://www.fedlex.admin.ch/eli/cc/2007/759/de) | Yes | *fide* covers B1 spoken and A1 written in the local national language. |
+| Regular 10-yr C-Permit (ordentliche Niederlassungsbewilligung) | 10 yrs (5 yrs under treaties) | **A2** | **A1** | [Art. 34 para. 2 AIG](https://www.fedlex.admin.ch/eli/cc/2007/758/de), [Art. 60 VZAE](https://www.fedlex.admin.ch/eli/cc/2007/759/de) | Yes | *fide* covers A2 spoken and A1 written; settlement-treaty exemptions may apply. |
+| Ordinary Naturalisation (federal minimum, 22 cantons) | 10 yrs CH + Permit C + 2 to 5 yrs canton | **B1** | **A2** | [Art. 6 BüV](https://www.fedlex.admin.ch/eli/cc/2016/543/de) | Yes | *fide* covers B1 spoken and A2 written; Art. 6 para. 2 BüV exemptions apply. |
+| Ordinary Naturalisation (4 higher-bar cantons: NW, SZ, TG, ZG) | 10 yrs CH + Permit C + 5 yrs canton | **B2** | **B1** | [Art. 6 BüV](https://www.fedlex.admin.ch/eli/cc/2016/543/de) + cantonal law | **No (*fide* B1 ceiling)** | *fide* certifies up to B1 only; requires a recognised B2 certificate (Goethe, telc, ÖSD, SDS, DELF/DALF, CELI, CILS) unless exempt. |
+
+---
+
 ## How to Cite
 
 Please credit **Emphanic (Passklar)** with a link to [https://www.passklar.ch/data/](https://www.passklar.ch/data/) under CC BY 4.0:
@@ -114,46 +178,11 @@ Please credit **Emphanic (Passklar)** with a link to [https://www.passklar.ch/da
   title        = {Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights},
   year         = {2027},
   publisher    = {Emphanic / Zenodo},
-  version      = {2027.1.1},
+  version      = {2027.1.2},
   doi          = {10.5281/zenodo.24951348},
   url          = {https://doi.org/10.5281/zenodo.24951348},
   license      = {CC-BY-4.0}
 }
-```
-
----
-
-## Publishing Commands (GitHub, Zenodo DOI, HuggingFace, Kaggle)
-
-### 1. GitHub + Automatic Zenodo Academic DOI
-
-```bash
-cd open-data/swiss-naturalisation-open-data
-git init -b main
-git add .
-git commit -m "Release v2027.1.1: Swiss Naturalisation Open Data (2027)"
-gh repo create passklar/swiss-naturalisation-open-data --public --source=. --remote=origin --push
-
-# Connect repository once at https://zenodo.org/account/settings/github/
-# Then create a release so Zenodo reads CITATION.cff and mints a permanent DOI:
-gh release create v2027.1.1 --title "Swiss Naturalisation Open Data v2027.1.1" --notes "CC BY 4.0 release covering all 26 Swiss cantons, Top 50 BFS municipalities, and statutory rights/court rulings."
-```
-
-### 2. HuggingFace Datasets
-
-```bash
-# Requires: pip install -U huggingface_hub && hf auth login
-hf repo create passklar/swiss-naturalisation-2027 --repo-type dataset
-hf upload passklar/swiss-naturalisation-2027 open-data/swiss-naturalisation-open-data . --repo-type dataset --commit-message "Release v2027.1.1"
-```
-
-### 3. Kaggle Datasets
-
-```bash
-# Requires: pip install kaggle (with ~/.kaggle/kaggle.json configured)
-kaggle datasets create -p open-data/swiss-naturalisation-open-data
-# For subsequent updates:
-kaggle datasets version -p open-data/swiss-naturalisation-open-data -m "Update v2027.1.1"
 ```
 
 ---

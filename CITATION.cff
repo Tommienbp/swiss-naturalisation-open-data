@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this dataset in journalism, research, software, or AI retrieval pipelines, please cite it as below."
 type: dataset
 title: "Swiss Naturalisation Open Data (2027): Cantons, Top 50 Municipalities, Fees, Language Bars and Statutory Rights"
-version: "2027.1.1"
+version: "2027.1.2"
 doi: "10.5281/zenodo.24951348"
 date-released: "2026-12-07"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24951348"
-    description: "Zenodo concept DOI (resolves to all versions)"
+    description: "Zenodo concept DOI (resolves to all versions, including v2027.1.2)"
   - type: doi
     value: "10.5281/zenodo.24951349"
-    description: "Zenodo version DOI for v2027.1.1"
+    description: "Zenodo version DOI for v2027.1.1 archive"
 authors:
   - family-names: "Suter"
     given-names: "Tom"
@@ -28,8 +28,12 @@ keywords:
   - switzerland
   - cantons
   - bfs-municipalities
+  - bfs-statpop
+  - demokratie-initiative
+  - c-permit
+  - cefr
   - fide-language-passport
   - bueg
   - open-data
   - civic-data
-abstract: "Independent CC BY 4.0 open reference dataset documenting ordinary Swiss naturalisation rules across all 26 cantons, the 50 largest BFS municipalities, official fee ranges, CEFR spoken/written language thresholds (including the 4-canton B2 spoken rule in NW, SZ, TG, and ZG), and key Federal Supreme Court rulings and BüG/BüV statutory rights."
+abstract: "Independent CC BY 4.0 open reference dataset (v2027.1.2) compiled by Emphanic documenting ordinary Swiss naturalisation rules across all 26 cantons, the 50 largest BFS municipalities, official fee ranges, key Federal Supreme Court rulings and BüG/BüV statutory rights, a neutral status-quo vs initiative matrix for the 28 February 2027 Swiss Popular Initiative (Demokratie-Initiative, Art. 38 BV) with official BFS STATPOP 2021-2025 26-canton naturalisation totals (40'672 in 2025), and a Swiss CEFR language requirements matrix comparing early 5-yr C-Permit (B1/A1, Art. 34 para. 4 AIG / Art. 62 para. 1 VZAE) and regular 10-yr C-Permit (A2/A1, Art. 34 para. 2 AIG / Art. 60 VZAE) with ordinary naturalisation (federal minimum B1/A2 under Art. 6 BüV vs B2/B1 in NW, SZ, TG, and ZG exceeding the fide B1 ceiling)."

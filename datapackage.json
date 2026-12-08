@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "swiss-naturalisation-open-data-2027",
   "title": "Swiss Naturalisation Open Data (2027)",
-  "description": "CC BY 4.0 civic reference dataset covering all 26 Swiss cantons, Top 50 BFS municipalities, official naturalisation fee ranges, CEFR language bars, and Swiss statutory rights and court rulings.",
-  "version": "2027.1.1",
+  "description": "CC BY 4.0 civic reference dataset (v2027.1.2) covering all 26 Swiss cantons, Top 50 BFS municipalities, official naturalisation fee ranges, BFS STATPOP 2021-2025 naturalisation totals (40'672 in 2025), the 28 February 2027 Demokratie-Initiative neutral comparison, Swiss CEFR C-Permit vs naturalisation language bars (including the fide B1 ceiling in NW/SZ/TG/ZG), and Swiss statutory rights and court rulings.",
+  "version": "2027.1.2",
   "homepage": "https://www.passklar.ch/data/",
   "licenses": [
     {
@@ -34,8 +34,24 @@
       "path": "https://www.fedlex.admin.ch/eli/cc/2016/543/de"
     },
     {
+      "title": "Fedlex: Foreign Nationals and Integration Act (AIG, SR 142.20)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2007/758/de"
+    },
+    {
+      "title": "Fedlex: Ordinance on Admission, Residence and Employment (VZAE, SR 142.201)",
+      "path": "https://www.fedlex.admin.ch/eli/cc/2007/759/de"
+    },
+    {
       "title": "Swiss Federal Statistical Office (BFS) Municipality Registry",
       "path": "https://www.bfs.admin.ch/bfs/de/home/grundlagen/agvch.html"
+    },
+    {
+      "title": "Swiss Federal Statistical Office (BFS) STATPOP (px-x-0103030100_102)",
+      "path": "https://www.pxweb.bfs.admin.ch/pxweb/de/px-x-0103030100_102/px-x-0103030100_102/px-x-0103030100_102.px/"
+    },
+    {
+      "title": "Swiss Federal Chancellery: Popular Initiative Demokratie-Initiative (28 February 2027)",
+      "path": "https://www.bk.admin.ch/ch/d/pore/vi/vis541.html"
     },
     {
       "title": "Swiss Federal Supreme Court (BGE 146 I 49)",
@@ -48,6 +64,9 @@
     "naturalisation",
     "cantons",
     "bfs",
+    "statpop",
+    "c-permit",
+    "cefr",
     "open-data",
     "civic-data"
   ],
